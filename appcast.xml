@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.4</title>
+      <pubDate>Fri, 04 Dec 2026 05:12:32 +0000</pubDate>
+      <sparkle:version>105</sparkle:version>
+      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Small fixes to finding your way around.</p><ul><li>Opening a panel in the town moves the keyboard into it, and Esc takes you back to where you were.</li><li>Quit and Uninstall are now at the bottom of Settings &gt; About instead of the Timer page.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.4.zip" length="15229581" type="application/octet-stream" sparkle:edSignature="fC2Ho56CzT58abgYIN8YA/nTSCPQGXTRzOemgxBUXW2toKgu0YdsBz7LGWoVmsHvgB9Odos6tJBlJNh0+QVADA=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.3</title>
       <pubDate>Fri, 04 Dec 2026 05:01:56 +0000</pubDate>
       <sparkle:version>101</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Report a bug from the notch menu or Settings, and see new versions at a glance.</p><ul><li>Report a Bug… sends your note plus what you were just doing, so problems are easy to track down.</li><li>A small dot on the settings button means an update is ready. Settings &gt; About installs it.</li><li>Campfire no longer opens at login unless you turn it on in Settings &gt; About.</li><li>Campfire stays open if macOS has not made an audio output available yet.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.2.zip" length="15203520" type="application/octet-stream" sparkle:edSignature="OiX8xZ2dStl11gPYlbjZ4FFXFfVeEMZWR+eVhCV1QYK0UhT/mvYtmfHxGvkhjn+iiHu354UCCdykOp6HoI1yAw=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.1</title>
-      <pubDate>Fri, 04 Dec 2026 00:33:49 +0000</pubDate>
-      <sparkle:version>74</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A small update to check that updates arrive and your town stays put.</p>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.1.zip" length="15177986" type="application/octet-stream" sparkle:edSignature="neiUlru3YvaJitMb2y3YxY5Vo7kc0oFNVkVK+fGEIcMbJ6Xw4ZYlrOgIjKUB4EDm+gijCgnpA44btHcmzHOMCg=="/>
     </item>
   </channel>
 </rss>
