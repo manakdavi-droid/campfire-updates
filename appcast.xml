@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.6</title>
+      <pubDate>Fri, 04 Dec 2026 16:20:45 +0000</pubDate>
+      <sparkle:version>148</sparkle:version>
+      <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Make your keeper your own, and bring a companion.</p><ul><li>A new keeper designer in Settings &gt; Your keeper: age, build, height, skin, ten hair styles, facial hair, glasses, tops, trousers, skirts or robes, cloaks and other layers, hats, and things to carry. Pick pronouns, save looks to come back to, and undo changes.</li><li>See your keeper large by the fire and at real size in the notch, at night, by day or in snow, while you choose.</li><li>Companions have their own tab: dog, cat, fox, and new rabbit and hen, each with coats, markings, a collar, bell or bandana, and a name.</li><li>The townspeople are more varied, from children to elders, and the fire lights the side of anyone standing near it.</li><li>Fixed a dark square that could float above the fire after boiling water.</li><li>The notch opens and closes more smoothly, without the small bounce.</li><li>Sound: the bard plays a written melody, sounds stay quiet while you focus, and town actions and bard music have their own volume.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.6.zip" length="15254173" type="application/octet-stream" sparkle:edSignature="3clfHOEq2L+VzHEcowlz6pwFeMZPSjYyxbqF40M4GBNNgqInJiGdnRWjBnTb9BNN5yXYsAawqUd/xJWrUctsAg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.5</title>
       <pubDate>Fri, 04 Dec 2026 07:08:31 +0000</pubDate>
       <sparkle:version>115</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Small fixes to finding your way around.</p><ul><li>Opening a panel in the town moves the keyboard into it, and Esc takes you back to where you were.</li><li>Quit and Uninstall are now at the bottom of Settings &gt; About instead of the Timer page.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.4.zip" length="15229581" type="application/octet-stream" sparkle:edSignature="fC2Ho56CzT58abgYIN8YA/nTSCPQGXTRzOemgxBUXW2toKgu0YdsBz7LGWoVmsHvgB9Odos6tJBlJNh0+QVADA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.3</title>
-      <pubDate>Fri, 04 Dec 2026 05:01:56 +0000</pubDate>
-      <sparkle:version>101</sparkle:version>
-      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A new map of the valley, and a way to start fresh.</p><ul><li>Open the Map from the town to see the valley drawn at night, with your camp lit by the fire. It grows as new areas open up.</li><li>Start a new town with a new keeper from Settings &gt; About. Your old town is saved, and Import can bring it back.</li><li>The Today list only shows what still needs you. Things you&#x27;ve already answered move to Earlier today.</li><li>The fire in the closed notch no longer flickers too fast.</li><li>A redesigned break card, journal and Focus column, with pixel icons throughout.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.3.zip" length="15229208" type="application/octet-stream" sparkle:edSignature="Jcqw0GtEsz8d+HTeHm1luEiqhYkwsEHRxslhafaAiscYEXzMh0aWJ0J9PVyV9gIAdZr0gBuk7S4W0CqtzCIMAA=="/>
     </item>
   </channel>
 </rss>
