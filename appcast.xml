@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.1</title>
+      <pubDate>Fri, 04 Dec 2026 00:33:49 +0000</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A small update to check that updates arrive and your town stays put.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.1.zip" length="15177986" type="application/octet-stream" sparkle:edSignature="neiUlru3YvaJitMb2y3YxY5Vo7kc0oFNVkVK+fGEIcMbJ6Xw4ZYlrOgIjKUB4EDm+gijCgnpA44btHcmzHOMCg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.0</title>
       <pubDate>Fri, 04 Dec 2026 00:28:32 +0000</pubDate>
       <sparkle:version>72</sparkle:version>
