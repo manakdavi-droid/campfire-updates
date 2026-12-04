@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.5</title>
+      <pubDate>Fri, 04 Dec 2026 07:08:31 +0000</pubDate>
+      <sparkle:version>115</sparkle:version>
+      <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes from the first friend playtest.</p><ul><li>The compact notch shows full hours, minutes and seconds.</li><li>The bard&#x27;s string sound no longer rings into a loud screech.</li><li>The Town fire status is no longer clipped.</li><li>The cat is easier to see at night.</li><li>Better text contrast, Reduce Motion, VoiceOver descriptions and keyboard focus in Settings.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.5.zip" length="15231562" type="application/octet-stream" sparkle:edSignature="mAchckpRZyMLOOHkQF2/ayQM8eNEP+YXT+jcWAIfTalnsaAqMzNZeAUVwECq47ocWSkzVCz6sNqXkVM5LNGvDA=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.4</title>
       <pubDate>Fri, 04 Dec 2026 05:12:32 +0000</pubDate>
       <sparkle:version>105</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A new map of the valley, and a way to start fresh.</p><ul><li>Open the Map from the town to see the valley drawn at night, with your camp lit by the fire. It grows as new areas open up.</li><li>Start a new town with a new keeper from Settings &gt; About. Your old town is saved, and Import can bring it back.</li><li>The Today list only shows what still needs you. Things you&#x27;ve already answered move to Earlier today.</li><li>The fire in the closed notch no longer flickers too fast.</li><li>A redesigned break card, journal and Focus column, with pixel icons throughout.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.3.zip" length="15229208" type="application/octet-stream" sparkle:edSignature="Jcqw0GtEsz8d+HTeHm1luEiqhYkwsEHRxslhafaAiscYEXzMh0aWJ0J9PVyV9gIAdZr0gBuk7S4W0CqtzCIMAA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.2</title>
-      <pubDate>Fri, 04 Dec 2026 01:20:54 +0000</pubDate>
-      <sparkle:version>80</sparkle:version>
-      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Report a bug from the notch menu or Settings, and see new versions at a glance.</p><ul><li>Report a Bug… sends your note plus what you were just doing, so problems are easy to track down.</li><li>A small dot on the settings button means an update is ready. Settings &gt; About installs it.</li><li>Campfire no longer opens at login unless you turn it on in Settings &gt; About.</li><li>Campfire stays open if macOS has not made an audio output available yet.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.2.zip" length="15203520" type="application/octet-stream" sparkle:edSignature="OiX8xZ2dStl11gPYlbjZ4FFXFfVeEMZWR+eVhCV1QYK0UhT/mvYtmfHxGvkhjn+iiHu354UCCdykOp6HoI1yAw=="/>
     </item>
   </channel>
 </rss>
