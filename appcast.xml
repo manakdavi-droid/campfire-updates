@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.7</title>
+      <pubDate>Fri, 04 Dec 2026 19:49:01 +0000</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Clearer, fairer moments in town.</p><ul><li>Nothing is answered for you any more. If you leave a small moment, like a deer or a passing merchant, it simply passes with nothing lost. Questions about your own people wait until you answer.</li><li>Everyone always eats and stays warm. A wolf can take a little food, but never more than a quarter, and new towns get a few quiet days first.</li><li>A small question mark appears over whoever is asking something in town. Tap them to answer.</li><li>Today puts the waiting question first, with no hurry, and explains favors, actions and why a gathering isn&#x27;t ready yet.</li><li>Favors say exactly how they count: just focus, nothing to click.</li><li>Talking to someone is free. Stay a while for a deeper chat, which costs one action.</li><li>Fixed several town events that could fail to start.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.7.zip" length="15258095" type="application/octet-stream" sparkle:edSignature="NJ7AdP1738Efui6Y7cNF0uw3AKQGfoR4n9Y/N6dgDJ5hI+JRl2efXmczGA5UjEwAFV5W9YxzUMF/bGtpFu6pBg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.6</title>
       <pubDate>Fri, 04 Dec 2026 16:20:45 +0000</pubDate>
       <sparkle:version>148</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Fixes from the first friend playtest.</p><ul><li>The compact notch shows full hours, minutes and seconds.</li><li>The bard&#x27;s string sound no longer rings into a loud screech.</li><li>The Town fire status is no longer clipped.</li><li>The cat is easier to see at night.</li><li>Better text contrast, Reduce Motion, VoiceOver descriptions and keyboard focus in Settings.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.5.zip" length="15231562" type="application/octet-stream" sparkle:edSignature="mAchckpRZyMLOOHkQF2/ayQM8eNEP+YXT+jcWAIfTalnsaAqMzNZeAUVwECq47ocWSkzVCz6sNqXkVM5LNGvDA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.4</title>
-      <pubDate>Fri, 04 Dec 2026 05:12:32 +0000</pubDate>
-      <sparkle:version>105</sparkle:version>
-      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Small fixes to finding your way around.</p><ul><li>Opening a panel in the town moves the keyboard into it, and Esc takes you back to where you were.</li><li>Quit and Uninstall are now at the bottom of Settings &gt; About instead of the Timer page.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.4.zip" length="15229581" type="application/octet-stream" sparkle:edSignature="fC2Ho56CzT58abgYIN8YA/nTSCPQGXTRzOemgxBUXW2toKgu0YdsBz7LGWoVmsHvgB9Odos6tJBlJNh0+QVADA=="/>
     </item>
   </channel>
 </rss>
