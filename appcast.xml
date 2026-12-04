@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Campfire</title>
+    <item>
+      <title>Campfire 2.0.0</title>
+      <pubDate>Fri, 04 Dec 2026 00:28:32 +0000</pubDate>
+      <sparkle:version>72</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The fire in the closed notch now runs at a smooth 60 frames a second while using about half the energy.</p><ul><li>Updates arrive by themselves: Campfire checks once a day and asks before installing.</li><li>Move your town to another Mac from Settings &gt; About.</li><li>Start the fire, rekindle it or add a log right from the Focus tab.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.0.zip" length="15177890" type="application/octet-stream" sparkle:edSignature="fIYm5jiVIGig1o5xhcJ3pboOlDxCAAxqsoowbCzvISCkr5ER4+mwFufKTyJSabsbZNVp6bbUoTBf0uhZDkb1CQ=="/>
+    </item>
+  </channel>
+</rss>
