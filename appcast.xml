@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.3</title>
+      <pubDate>Fri, 04 Dec 2026 05:01:56 +0000</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new map of the valley, and a way to start fresh.</p><ul><li>Open the Map from the town to see the valley drawn at night, with your camp lit by the fire. It grows as new areas open up.</li><li>Start a new town with a new keeper from Settings &gt; About. Your old town is saved, and Import can bring it back.</li><li>The Today list only shows what still needs you. Things you&#x27;ve already answered move to Earlier today.</li><li>The fire in the closed notch no longer flickers too fast.</li><li>A redesigned break card, journal and Focus column, with pixel icons throughout.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.3.zip" length="15229208" type="application/octet-stream" sparkle:edSignature="Jcqw0GtEsz8d+HTeHm1luEiqhYkwsEHRxslhafaAiscYEXzMh0aWJ0J9PVyV9gIAdZr0gBuk7S4W0CqtzCIMAA=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.2</title>
       <pubDate>Fri, 04 Dec 2026 01:20:54 +0000</pubDate>
       <sparkle:version>80</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A small update to check that updates arrive and your town stays put.</p>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.1.zip" length="15177986" type="application/octet-stream" sparkle:edSignature="neiUlru3YvaJitMb2y3YxY5Vo7kc0oFNVkVK+fGEIcMbJ6Xw4ZYlrOgIjKUB4EDm+gijCgnpA44btHcmzHOMCg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.0</title>
-      <pubDate>Fri, 04 Dec 2026 00:28:32 +0000</pubDate>
-      <sparkle:version>72</sparkle:version>
-      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The fire in the closed notch now runs at a smooth 60 frames a second while using about half the energy.</p><ul><li>Updates arrive by themselves: Campfire checks once a day and asks before installing.</li><li>Move your town to another Mac from Settings &gt; About.</li><li>Start the fire, rekindle it or add a log right from the Focus tab.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.0.zip" length="15177890" type="application/octet-stream" sparkle:edSignature="fIYm5jiVIGig1o5xhcJ3pboOlDxCAAxqsoowbCzvISCkr5ER4+mwFufKTyJSabsbZNVp6bbUoTBf0uhZDkb1CQ=="/>
     </item>
   </channel>
 </rss>
