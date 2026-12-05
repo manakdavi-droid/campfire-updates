@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.12</title>
+      <pubDate>Sat, 05 Dec 2026 22:57:45 +0000</pubDate>
+      <sparkle:version>356</sparkle:version>
+      <sparkle:shortVersionString>2.0.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A calmer camp, with more to say and a clearer day ahead.</p><ul><li>Focus, Town, Today and the people panels have a quieter layout with clearer choices. The small town preview stays above the expanded view.</li><li>The Focus screen now has a simpler stopwatch and a Pomodoro dial. Click the middle of the dial to cycle through 25/5, 50/10, 90/15 and custom lengths.</li><li>Today&#x27;s view puts the day, recent moments and tonight&#x27;s options together. Choices and newcomer invitations work from their panels again.</li><li>People speak first when you visit them in town. Your replies fit what they said, only one conversation stays open, and someone with a question waits for you.</li><li>The first focus of the day lights the campfire right away. You can still use the fire and town without starting a focus session for them.</li><li>The town has richer firelight, building shadows and character shapes. The river keeps one steady sound without the stray splashes.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.12.zip" length="39653036" type="application/octet-stream" sparkle:edSignature="Yo+9wmy17zApldEgqPjD5gL7A8+TbiRgfXaMCSp3NBpJNb9nKOzSfLMY2VTRiuo0SyxAdoywl+WXmXtnVty/Bg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.11</title>
       <pubDate>Sat, 05 Dec 2026 19:55:02 +0000</pubDate>
       <sparkle:version>222</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>Snow lying on the ground stays in place, including when you look around town or change the view.</li><li>Snow on trees and buildings follows the current weather without drifting across people.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.10.zip" length="38871161" type="application/octet-stream" sparkle:edSignature="cXW0XxGgksqFWdOP6g4Fx5Is+hLXcMCUku1Yfbx9h38KG07ddH6IPA7OpZws9rjJzMWuGktdmdu0IPV6YJbnAA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.8</title>
-      <pubDate>Sat, 05 Dec 2026 07:26:47 +0000</pubDate>
-      <sparkle:version>217</sparkle:version>
-      <sparkle:shortVersionString>2.0.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Talk to your people in the town, and a town that sounds real.</p><ul><li>Click someone in town to see what you can do with them, right above their head. Your keeper walks over and does it: hands over the food or a carving, or sits down beside them.</li><li>Talking is a real conversation now. After they speak, pick what to say back, and they answer in their own little voice as the words appear.</li><li>The town&#x27;s sounds are real recordings with many versions of each: fire, rain, wind, river, birds, night, frogs and hens move between recordings so nothing loops.</li><li>Animals sound only when they&#x27;re doing something nearby, footsteps follow the ground, and whoever plays music by the fire plays relaxed tunes on a real banjo and strumstick.</li><li>Press Control-Option-Command-R anywhere to send feedback or a bug in a few seconds. You can change the shortcut in Settings &gt; Shortcuts.</li><li>Fixed a short stutter that could happen in the town&#x27;s sounds.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.8.zip" length="38869437" type="application/octet-stream" sparkle:edSignature="yZmEHaI98C+mGwK0YYUq1mmW6gC2pWbbs2wWh+vVk9xSlOaP7qDWrZfgb3GjHtrNlKH8qk+VB0H+Y3DzTl2gCg=="/>
     </item>
   </channel>
 </rss>
