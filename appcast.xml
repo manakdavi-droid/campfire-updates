@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.8</title>
+      <pubDate>Sat, 05 Dec 2026 07:26:47 +0000</pubDate>
+      <sparkle:version>217</sparkle:version>
+      <sparkle:shortVersionString>2.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Talk to your people in the town, and a town that sounds real.</p><ul><li>Click someone in town to see what you can do with them, right above their head. Your keeper walks over and does it: hands over the food or a carving, or sits down beside them.</li><li>Talking is a real conversation now. After they speak, pick what to say back, and they answer in their own little voice as the words appear.</li><li>The town&#x27;s sounds are real recordings with many versions of each: fire, rain, wind, river, birds, night, frogs and hens move between recordings so nothing loops.</li><li>Animals sound only when they&#x27;re doing something nearby, footsteps follow the ground, and whoever plays music by the fire plays relaxed tunes on a real banjo and strumstick.</li><li>Press Control-Option-Command-R anywhere to send feedback or a bug in a few seconds. You can change the shortcut in Settings &gt; Shortcuts.</li><li>Fixed a short stutter that could happen in the town&#x27;s sounds.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.8.zip" length="38869437" type="application/octet-stream" sparkle:edSignature="yZmEHaI98C+mGwK0YYUq1mmW6gC2pWbbs2wWh+vVk9xSlOaP7qDWrZfgb3GjHtrNlKH8qk+VB0H+Y3DzTl2gCg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.7</title>
       <pubDate>Fri, 04 Dec 2026 19:49:01 +0000</pubDate>
       <sparkle:version>154</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Make your keeper your own, and bring a companion.</p><ul><li>A new keeper designer in Settings &gt; Your keeper: age, build, height, skin, ten hair styles, facial hair, glasses, tops, trousers, skirts or robes, cloaks and other layers, hats, and things to carry. Pick pronouns, save looks to come back to, and undo changes.</li><li>See your keeper large by the fire and at real size in the notch, at night, by day or in snow, while you choose.</li><li>Companions have their own tab: dog, cat, fox, and new rabbit and hen, each with coats, markings, a collar, bell or bandana, and a name.</li><li>The townspeople are more varied, from children to elders, and the fire lights the side of anyone standing near it.</li><li>Fixed a dark square that could float above the fire after boiling water.</li><li>The notch opens and closes more smoothly, without the small bounce.</li><li>Sound: the bard plays a written melody, sounds stay quiet while you focus, and town actions and bard music have their own volume.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.6.zip" length="15254173" type="application/octet-stream" sparkle:edSignature="3clfHOEq2L+VzHEcowlz6pwFeMZPSjYyxbqF40M4GBNNgqInJiGdnRWjBnTb9BNN5yXYsAawqUd/xJWrUctsAg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.5</title>
-      <pubDate>Fri, 04 Dec 2026 07:08:31 +0000</pubDate>
-      <sparkle:version>115</sparkle:version>
-      <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Fixes from the first friend playtest.</p><ul><li>The compact notch shows full hours, minutes and seconds.</li><li>The bard&#x27;s string sound no longer rings into a loud screech.</li><li>The Town fire status is no longer clipped.</li><li>The cat is easier to see at night.</li><li>Better text contrast, Reduce Motion, VoiceOver descriptions and keyboard focus in Settings.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.5.zip" length="15231562" type="application/octet-stream" sparkle:edSignature="mAchckpRZyMLOOHkQF2/ayQM8eNEP+YXT+jcWAIfTalnsaAqMzNZeAUVwECq47ocWSkzVCz6sNqXkVM5LNGvDA=="/>
     </item>
   </channel>
 </rss>
