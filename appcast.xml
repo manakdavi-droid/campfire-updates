@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.10</title>
+      <pubDate>Sat, 05 Dec 2026 19:34:07 +0000</pubDate>
+      <sparkle:version>220</sparkle:version>
+      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Snow lying on the ground stays in place, including when you look around town or change the view.</li><li>Snow on trees and buildings follows the current weather without drifting across people.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.10.zip" length="38871161" type="application/octet-stream" sparkle:edSignature="cXW0XxGgksqFWdOP6g4Fx5Is+hLXcMCUku1Yfbx9h38KG07ddH6IPA7OpZws9rjJzMWuGktdmdu0IPV6YJbnAA=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.8</title>
       <pubDate>Sat, 05 Dec 2026 07:26:47 +0000</pubDate>
       <sparkle:version>217</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Clearer, fairer moments in town.</p><ul><li>Nothing is answered for you any more. If you leave a small moment, like a deer or a passing merchant, it simply passes with nothing lost. Questions about your own people wait until you answer.</li><li>Everyone always eats and stays warm. A wolf can take a little food, but never more than a quarter, and new towns get a few quiet days first.</li><li>A small question mark appears over whoever is asking something in town. Tap them to answer.</li><li>Today puts the waiting question first, with no hurry, and explains favors, actions and why a gathering isn&#x27;t ready yet.</li><li>Favors say exactly how they count: just focus, nothing to click.</li><li>Talking to someone is free. Stay a while for a deeper chat, which costs one action.</li><li>Fixed several town events that could fail to start.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.7.zip" length="15258095" type="application/octet-stream" sparkle:edSignature="NJ7AdP1738Efui6Y7cNF0uw3AKQGfoR4n9Y/N6dgDJ5hI+JRl2efXmczGA5UjEwAFV5W9YxzUMF/bGtpFu6pBg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.6</title>
-      <pubDate>Fri, 04 Dec 2026 16:20:45 +0000</pubDate>
-      <sparkle:version>148</sparkle:version>
-      <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Make your keeper your own, and bring a companion.</p><ul><li>A new keeper designer in Settings &gt; Your keeper: age, build, height, skin, ten hair styles, facial hair, glasses, tops, trousers, skirts or robes, cloaks and other layers, hats, and things to carry. Pick pronouns, save looks to come back to, and undo changes.</li><li>See your keeper large by the fire and at real size in the notch, at night, by day or in snow, while you choose.</li><li>Companions have their own tab: dog, cat, fox, and new rabbit and hen, each with coats, markings, a collar, bell or bandana, and a name.</li><li>The townspeople are more varied, from children to elders, and the fire lights the side of anyone standing near it.</li><li>Fixed a dark square that could float above the fire after boiling water.</li><li>The notch opens and closes more smoothly, without the small bounce.</li><li>Sound: the bard plays a written melody, sounds stay quiet while you focus, and town actions and bard music have their own volume.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.6.zip" length="15254173" type="application/octet-stream" sparkle:edSignature="3clfHOEq2L+VzHEcowlz6pwFeMZPSjYyxbqF40M4GBNNgqInJiGdnRWjBnTb9BNN5yXYsAawqUd/xJWrUctsAg=="/>
     </item>
   </channel>
 </rss>
