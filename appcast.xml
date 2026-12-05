@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.11</title>
+      <pubDate>Sat, 05 Dec 2026 19:55:02 +0000</pubDate>
+      <sparkle:version>222</sparkle:version>
+      <sparkle:shortVersionString>2.0.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Snow gathers in broader drifts and hangs over the riverbank instead of reading as scattered white marks or a flat line.</li><li>The bank is one pixel deeper above the water, in snowy and clear weather.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.11.zip" length="38871285" type="application/octet-stream" sparkle:edSignature="QNRHnTGOVsAyuGMiHoi/xWST5JepPlVBmNvLdAxistRUmZAZDi5lzPcLPyn2jdarncgaElTR60s4kHu/t6kLAg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.10</title>
       <pubDate>Sat, 05 Dec 2026 19:34:07 +0000</pubDate>
       <sparkle:version>220</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Talk to your people in the town, and a town that sounds real.</p><ul><li>Click someone in town to see what you can do with them, right above their head. Your keeper walks over and does it: hands over the food or a carving, or sits down beside them.</li><li>Talking is a real conversation now. After they speak, pick what to say back, and they answer in their own little voice as the words appear.</li><li>The town&#x27;s sounds are real recordings with many versions of each: fire, rain, wind, river, birds, night, frogs and hens move between recordings so nothing loops.</li><li>Animals sound only when they&#x27;re doing something nearby, footsteps follow the ground, and whoever plays music by the fire plays relaxed tunes on a real banjo and strumstick.</li><li>Press Control-Option-Command-R anywhere to send feedback or a bug in a few seconds. You can change the shortcut in Settings &gt; Shortcuts.</li><li>Fixed a short stutter that could happen in the town&#x27;s sounds.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.8.zip" length="38869437" type="application/octet-stream" sparkle:edSignature="yZmEHaI98C+mGwK0YYUq1mmW6gC2pWbbs2wWh+vVk9xSlOaP7qDWrZfgb3GjHtrNlKH8qk+VB0H+Y3DzTl2gCg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.7</title>
-      <pubDate>Fri, 04 Dec 2026 19:49:01 +0000</pubDate>
-      <sparkle:version>154</sparkle:version>
-      <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Clearer, fairer moments in town.</p><ul><li>Nothing is answered for you any more. If you leave a small moment, like a deer or a passing merchant, it simply passes with nothing lost. Questions about your own people wait until you answer.</li><li>Everyone always eats and stays warm. A wolf can take a little food, but never more than a quarter, and new towns get a few quiet days first.</li><li>A small question mark appears over whoever is asking something in town. Tap them to answer.</li><li>Today puts the waiting question first, with no hurry, and explains favors, actions and why a gathering isn&#x27;t ready yet.</li><li>Favors say exactly how they count: just focus, nothing to click.</li><li>Talking to someone is free. Stay a while for a deeper chat, which costs one action.</li><li>Fixed several town events that could fail to start.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.7.zip" length="15258095" type="application/octet-stream" sparkle:edSignature="NJ7AdP1738Efui6Y7cNF0uw3AKQGfoR4n9Y/N6dgDJ5hI+JRl2efXmczGA5UjEwAFV5W9YxzUMF/bGtpFu6pBg=="/>
     </item>
   </channel>
 </rss>
