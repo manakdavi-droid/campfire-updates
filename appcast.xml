@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.14</title>
+      <pubDate>Sun, 06 Dec 2026 21:10:33 +0000</pubDate>
+      <sparkle:version>469</sparkle:version>
+      <sparkle:shortVersionString>2.0.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Smoother, with three more stories.</p><ul><li>Much smoother town: no more freezes when a story starts, people gather, the weather changes or someone speaks.</li><li>Menus, Today, People and conversations respond faster.</li><li>The closed notch no longer flashes black when you hover or when the town picture changes.</li><li>Three more stories: Ren and the farm, Nell and the mended kettle, and Mira planning the bridge.</li><li>Story lines read more naturally, and every answer follows the choice you made.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.14.zip" length="39697592" type="application/octet-stream" sparkle:edSignature="optGuVKUmzq714WciuxQo1ozMSioQU26puoBWO0OJJMWN4Cx/4YheSItNdqsBMAUjMo98LfoHzhd0aYYrzEPCg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.13</title>
       <pubDate>Sun, 06 Dec 2026 17:46:06 +0000</pubDate>
       <sparkle:version>456</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A calmer camp, with more to say and a clearer day ahead.</p><ul><li>Focus, Town, Today and the people panels have a quieter layout with clearer choices. The small town preview stays above the expanded view.</li><li>The Focus screen now has a simpler stopwatch and a Pomodoro dial. Click the middle of the dial to cycle through 25/5, 50/10, 90/15 and custom lengths.</li><li>Today&#x27;s view puts the day, recent moments and tonight&#x27;s options together. Choices and newcomer invitations work from their panels again.</li><li>People speak first when you visit them in town. Your replies fit what they said, only one conversation stays open, and someone with a question waits for you.</li><li>The first focus of the day lights the campfire right away. You can still use the fire and town without starting a focus session for them.</li><li>The town has richer firelight, building shadows and character shapes. The river keeps one steady sound without the stray splashes.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.12.zip" length="39653036" type="application/octet-stream" sparkle:edSignature="Yo+9wmy17zApldEgqPjD5gL7A8+TbiRgfXaMCSp3NBpJNb9nKOzSfLMY2VTRiuo0SyxAdoywl+WXmXtnVty/Bg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.11</title>
-      <pubDate>Sat, 05 Dec 2026 19:55:02 +0000</pubDate>
-      <sparkle:version>222</sparkle:version>
-      <sparkle:shortVersionString>2.0.11</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Snow gathers in broader drifts and hangs over the riverbank instead of reading as scattered white marks or a flat line.</li><li>The bank is one pixel deeper above the water, in snowy and clear weather.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.11.zip" length="38871285" type="application/octet-stream" sparkle:edSignature="QNRHnTGOVsAyuGMiHoi/xWST5JepPlVBmNvLdAxistRUmZAZDi5lzPcLPyn2jdarncgaElTR60s4kHu/t6kLAg=="/>
     </item>
   </channel>
 </rss>
