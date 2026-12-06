@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.13</title>
+      <pubDate>Sun, 06 Dec 2026 17:46:06 +0000</pubDate>
+      <sparkle:version>456</sparkle:version>
+      <sparkle:shortVersionString>2.0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Stories in town, and a warmer camp at night.</p><ul><li>Nine short stories now happen in town as people move in: Orla the traveller, Bram and Hana&#x27;s split axe, Eira&#x27;s recipe card, Tavi&#x27;s unfinished tune, Pia and Lio&#x27;s map, Jordan&#x27;s map, Emmit&#x27;s loose bridge plank, Ronan&#x27;s cloth and Juno&#x27;s cup. Each one waits for you, never comes during focus and costs nothing.</li><li>In a story, each person speaks above their own head and your lines show as &quot;You&quot;. What you choose leaves something in town, like an axe on a hook or a sign by the bridge.</li><li>Relighting the fire takes a while now: a flint, then blowing on an ember, then twigs and a small flame.</li><li>People react to the town: they glance at the fire, flinch at a wolf and settle again, and talk with their hands when it&#x27;s their turn.</li><li>At night the fire warms the ground, lit windows show in the river, fog glows near the fire and rain hides the stars.</li><li>Starting focus quiets any town sound that was still playing. Reduce Motion now means less falling rain, snow and sparks.</li><li>Optional sound captions, and Settings &gt; About now lists who made the sounds and the font.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.13.zip" length="39689247" type="application/octet-stream" sparkle:edSignature="gC7Ctg/S5bWPvqu4PmSiJTfdZRhMW5T89XAT8X96fypvo0gnvs3K+TiPo0X1XoFcbcIlQ6Y1QlbZsxuTYJA0CA=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.12</title>
       <pubDate>Sat, 05 Dec 2026 22:57:45 +0000</pubDate>
       <sparkle:version>356</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>Snow gathers in broader drifts and hangs over the riverbank instead of reading as scattered white marks or a flat line.</li><li>The bank is one pixel deeper above the water, in snowy and clear weather.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.11.zip" length="38871285" type="application/octet-stream" sparkle:edSignature="QNRHnTGOVsAyuGMiHoi/xWST5JepPlVBmNvLdAxistRUmZAZDi5lzPcLPyn2jdarncgaElTR60s4kHu/t6kLAg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.10</title>
-      <pubDate>Sat, 05 Dec 2026 19:34:07 +0000</pubDate>
-      <sparkle:version>220</sparkle:version>
-      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Snow lying on the ground stays in place, including when you look around town or change the view.</li><li>Snow on trees and buildings follows the current weather without drifting across people.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.10.zip" length="38871161" type="application/octet-stream" sparkle:edSignature="cXW0XxGgksqFWdOP6g4Fx5Is+hLXcMCUku1Yfbx9h38KG07ddH6IPA7OpZws9rjJzMWuGktdmdu0IPV6YJbnAA=="/>
     </item>
   </channel>
 </rss>
