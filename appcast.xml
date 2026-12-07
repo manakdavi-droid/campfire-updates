@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.15</title>
+      <pubDate>Mon, 07 Dec 2026 02:05:31 +0000</pubDate>
+      <sparkle:version>481</sparkle:version>
+      <sparkle:shortVersionString>2.0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Better fire sounds and an easier town view.</p><ul><li>Putting a log on the fire sounds real now: a heavy log settling into the embers, a few sparks, and the fire swells for a moment. Five versions take turns.</li><li>The fire itself uses new recordings, with a soft small fire when it&#x27;s low. The made-up crackles are gone.</li><li>New setting in Sound: &quot;Hear the town while you focus&quot; keeps the town, the log and its chime playing during a session.</li><li>The town view has no zoom buttons now. Scroll up and down to zoom, sideways to look along the valley, or pinch on the trackpad. Zooming out stops when the whole town fits.</li><li>Grass no longer looks like it&#x27;s crawling along the ground.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.15.zip" length="40661150" type="application/octet-stream" sparkle:edSignature="dkax3ur6Xz/3tK0ulvTVWlCwf8CtN1zyVWIk6tnYRnutgY+MPS+hAARASrpkmp7mWNOyihcf4VK4KF2+ZzeZAg=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.14</title>
       <pubDate>Sun, 06 Dec 2026 21:10:33 +0000</pubDate>
       <sparkle:version>469</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Stories in town, and a warmer camp at night.</p><ul><li>Nine short stories now happen in town as people move in: Orla the traveller, Bram and Hana&#x27;s split axe, Eira&#x27;s recipe card, Tavi&#x27;s unfinished tune, Pia and Lio&#x27;s map, Jordan&#x27;s map, Emmit&#x27;s loose bridge plank, Ronan&#x27;s cloth and Juno&#x27;s cup. Each one waits for you, never comes during focus and costs nothing.</li><li>In a story, each person speaks above their own head and your lines show as &quot;You&quot;. What you choose leaves something in town, like an axe on a hook or a sign by the bridge.</li><li>Relighting the fire takes a while now: a flint, then blowing on an ember, then twigs and a small flame.</li><li>People react to the town: they glance at the fire, flinch at a wolf and settle again, and talk with their hands when it&#x27;s their turn.</li><li>At night the fire warms the ground, lit windows show in the river, fog glows near the fire and rain hides the stars.</li><li>Starting focus quiets any town sound that was still playing. Reduce Motion now means less falling rain, snow and sparks.</li><li>Optional sound captions, and Settings &gt; About now lists who made the sounds and the font.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.13.zip" length="39689247" type="application/octet-stream" sparkle:edSignature="gC7Ctg/S5bWPvqu4PmSiJTfdZRhMW5T89XAT8X96fypvo0gnvs3K+TiPo0X1XoFcbcIlQ6Y1QlbZsxuTYJA0CA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.12</title>
-      <pubDate>Sat, 05 Dec 2026 22:57:45 +0000</pubDate>
-      <sparkle:version>356</sparkle:version>
-      <sparkle:shortVersionString>2.0.12</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A calmer camp, with more to say and a clearer day ahead.</p><ul><li>Focus, Town, Today and the people panels have a quieter layout with clearer choices. The small town preview stays above the expanded view.</li><li>The Focus screen now has a simpler stopwatch and a Pomodoro dial. Click the middle of the dial to cycle through 25/5, 50/10, 90/15 and custom lengths.</li><li>Today&#x27;s view puts the day, recent moments and tonight&#x27;s options together. Choices and newcomer invitations work from their panels again.</li><li>People speak first when you visit them in town. Your replies fit what they said, only one conversation stays open, and someone with a question waits for you.</li><li>The first focus of the day lights the campfire right away. You can still use the fire and town without starting a focus session for them.</li><li>The town has richer firelight, building shadows and character shapes. The river keeps one steady sound without the stray splashes.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.12.zip" length="39653036" type="application/octet-stream" sparkle:edSignature="Yo+9wmy17zApldEgqPjD5gL7A8+TbiRgfXaMCSp3NBpJNb9nKOzSfLMY2VTRiuo0SyxAdoywl+WXmXtnVty/Bg=="/>
     </item>
   </channel>
 </rss>
