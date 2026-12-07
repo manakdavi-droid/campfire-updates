@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.16</title>
+      <pubDate>Mon, 07 Dec 2026 02:11:38 +0000</pubDate>
+      <sparkle:version>483</sparkle:version>
+      <sparkle:shortVersionString>2.0.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The fire sits on the ground again.</p><ul><li>The flames now rest on a bed of glowing coals at every size, instead of floating above the ground when the logs burn down.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.16.zip" length="40661245" type="application/octet-stream" sparkle:edSignature="TjP/QS4yNm+XEyL42zu4xGHrlmCb6DMlDRDvfLFPa6ll+XPGCAElKMSnj6BtrORh3YVed+fKtpdBoNk8o/odCw=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.15</title>
       <pubDate>Mon, 07 Dec 2026 02:05:31 +0000</pubDate>
       <sparkle:version>481</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Smoother, with three more stories.</p><ul><li>Much smoother town: no more freezes when a story starts, people gather, the weather changes or someone speaks.</li><li>Menus, Today, People and conversations respond faster.</li><li>The closed notch no longer flashes black when you hover or when the town picture changes.</li><li>Three more stories: Ren and the farm, Nell and the mended kettle, and Mira planning the bridge.</li><li>Story lines read more naturally, and every answer follows the choice you made.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.14.zip" length="39697592" type="application/octet-stream" sparkle:edSignature="optGuVKUmzq714WciuxQo1ozMSioQU26puoBWO0OJJMWN4Cx/4YheSItNdqsBMAUjMo98LfoHzhd0aYYrzEPCg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.13</title>
-      <pubDate>Sun, 06 Dec 2026 17:46:06 +0000</pubDate>
-      <sparkle:version>456</sparkle:version>
-      <sparkle:shortVersionString>2.0.13</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Stories in town, and a warmer camp at night.</p><ul><li>Nine short stories now happen in town as people move in: Orla the traveller, Bram and Hana&#x27;s split axe, Eira&#x27;s recipe card, Tavi&#x27;s unfinished tune, Pia and Lio&#x27;s map, Jordan&#x27;s map, Emmit&#x27;s loose bridge plank, Ronan&#x27;s cloth and Juno&#x27;s cup. Each one waits for you, never comes during focus and costs nothing.</li><li>In a story, each person speaks above their own head and your lines show as &quot;You&quot;. What you choose leaves something in town, like an axe on a hook or a sign by the bridge.</li><li>Relighting the fire takes a while now: a flint, then blowing on an ember, then twigs and a small flame.</li><li>People react to the town: they glance at the fire, flinch at a wolf and settle again, and talk with their hands when it&#x27;s their turn.</li><li>At night the fire warms the ground, lit windows show in the river, fog glows near the fire and rain hides the stars.</li><li>Starting focus quiets any town sound that was still playing. Reduce Motion now means less falling rain, snow and sparks.</li><li>Optional sound captions, and Settings &gt; About now lists who made the sounds and the font.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.13.zip" length="39689247" type="application/octet-stream" sparkle:edSignature="gC7Ctg/S5bWPvqu4PmSiJTfdZRhMW5T89XAT8X96fypvo0gnvs3K+TiPo0X1XoFcbcIlQ6Y1QlbZsxuTYJA0CA=="/>
     </item>
   </channel>
 </rss>
