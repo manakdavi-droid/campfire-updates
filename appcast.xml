@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.0.24</title>
+      <pubDate>Mon, 07 Dec 2026 05:05:19 +0000</pubDate>
+      <sparkle:version>494</sparkle:version>
+      <sparkle:shortVersionString>2.0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Smaller panel buttons.</p><ul><li>Buttons in the side panels (like &quot;Make it happen&quot; and &quot;Start building&quot;) use smaller, lighter lettering.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.24.zip" length="43220511" type="application/octet-stream" sparkle:edSignature="WzspvApmxcVd+igHltAgLHPKMZrZRs2gm4S7jsaz/W51Fbzhp2BEtg/wV7ffL0GhK4M9SCyitrxgimCU3bxSAQ=="/>
+    </item>
+    <item>
       <title>Campfire 2.0.23</title>
       <pubDate>Mon, 07 Dec 2026 04:59:48 +0000</pubDate>
       <sparkle:version>493</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Cleaner, matching text.</p><ul><li>Text across the app follows one style now: the pixel font for tabs, titles and main buttons, drawn at sizes where it stays sharp, and the Mac&#x27;s own font for everything you read.</li><li>Settings, the welcome window and the blocked-app screen match the town window&#x27;s colours and titles.</li><li>The new-day banner reads &quot;Day 12&quot; instead of shouting it.</li><li>The &quot;Focus to light it&quot; line under the fire is gone.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.22.zip" length="43220416" type="application/octet-stream" sparkle:edSignature="sJX5EIXeahzSzA6geQzdInj3yvsXagcJaaghjXjnUf39cG1hl2BqAuR9C/mhTmHiun5TuqCI47N22wA/T1v3Dw=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.21</title>
-      <pubDate>Mon, 07 Dec 2026 04:19:13 +0000</pubDate>
-      <sparkle:version>490</sparkle:version>
-      <sparkle:shortVersionString>2.0.21</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Quiet when you&#x27;re on a call.</p><ul><li>Campfire goes quiet on its own when another app is on a call (FaceTime, Zoom, Meet and others) or playing sound, like a YouTube video or music, and the town comes back a few seconds after it ends. Turn it off in Settings &gt; Sound &gt; Go quiet during calls and videos. Noticing videos and music needs macOS 14.2 or later; calls work on any version.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.21.zip" length="43219332" type="application/octet-stream" sparkle:edSignature="N8IWHCB7HGPfLqmkKV4oh5lW6Isgbn+p3PQlCi2u1+kRMZx+d70B2Q6ft34w8eMEZwfHtEgZu5DguKoDrLCeBA=="/>
     </item>
   </channel>
 </rss>
