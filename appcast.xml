@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.1.2</title>
+      <pubDate>Tue, 08 Dec 2026 19:08:16 +0000</pubDate>
+      <sparkle:version>581</sparkle:version>
+      <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Build flags stay out of the fog, and the pot tells you when it is short.</p><ul><li>A build flag never shows out in the fog any more. If the spot is in the fog, its flag stands at the edge of what you can see.</li><li>When you pay for a light out in the fog, a small flame is carried out and set in the ground, so you can watch it being built.</li><li>The sparks round a spot show what you have: bright ones the pot can cover, dim ones it can&#x27;t.</li><li>Tapping something the pot can&#x27;t cover now blinks the dim sparks, shakes the pot, and tells you about how many more minutes of focus it needs.</li><li>Things in the Build list that are locked now say why when you press them.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.2.zip" length="43425494" type="application/octet-stream" sparkle:edSignature="L8U+htAA+3oJSrkwxlGTYPQVu2xppiBbj/twYBDO+a3m8Ua/FwREuRf8K6dzDldwJul+BxymWSZFlZyDkxE5Dw=="/>
+    </item>
+    <item>
       <title>Campfire 2.1.1</title>
       <pubDate>Tue, 08 Dec 2026 18:14:18 +0000</pubDate>
       <sparkle:version>578</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Embers: one thing to earn, a valley to light, and people to find in the fog.</p><ul><li>Focus now earns embers, kept in a clay pot by the fire. Embers are the only thing you spend. Wood, food, feasts, bonfires and gifts are gone.</li><li>In a break, flags mark what you can build. Sparks circling a spot show its cost. Tents, cabins, light posts, outposts, a bridge and more are all bought with embers.</li><li>The valley is much bigger, with real places in it: a spring, a quarry, a hollow oak, a fishing pool, old ruins and others.</li><li>A whole valley is lit by about sixteen lights now. A new light draws the fog back and uncovers something left behind from an ordinary day.</li><li>Torch trips walk toward landmarks at 25, 50 and 90 minutes of focus and bring back things that belonged to the people the fog took. A new Book tab keeps them.</li><li>People come home one way now: find three of someone&#x27;s four things, build them a bed, and the next trip goes and finds them.</li><li>Every night the day&#x27;s focus is weighed against your daily goal. Reach it and every lamp holds. Fall short and the pot burns embers to hold the far lamp, or it burns low. Rest days are never touched.</li><li>Your town is converted once when you update: everyone and every building you have stays, extra light posts come down and their embers go back in the pot.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.0.zip" length="43407198" type="application/octet-stream" sparkle:edSignature="rx8U7wkoldsjxbW5aFjwRtsC9rOcMrJ7C4q5GG9sqTFN6/yYajpr5csMkjoaROcmMSUwSxJxUsofiRNsiXMLAQ=="/>
-    </item>
-    <item>
-      <title>Campfire 2.0.28</title>
-      <pubDate>Mon, 07 Dec 2026 20:14:50 +0000</pubDate>
-      <sparkle:version>523</sparkle:version>
-      <sparkle:shortVersionString>2.0.28</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The fog now lies over the water too, instead of stopping at the bank.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.0.28.zip" length="43245122" type="application/octet-stream" sparkle:edSignature="7uUYpN3wzqdNbCCH4RCAwmlAPFU+3n23g1Q64MpinrZVgUKvwA2NBZ6dy9vM0K1XZyFa91QqDS3Mq3gqve7DCA=="/>
     </item>
   </channel>
 </rss>
