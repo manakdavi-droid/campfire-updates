@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.1.3</title>
+      <pubDate>Tue, 08 Dec 2026 20:32:23 +0000</pubDate>
+      <sparkle:version>585</sparkle:version>
+      <sparkle:shortVersionString>2.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The traveller stays put, coals make a sound, and music no longer mutes the game.</p><ul><li>Whoever carries the torch is now in one place whether the notch is open or closed. They no longer run back when you close it and out again when you open it.</li><li>The traveller reaches a landmark exactly when the line says the minutes are up.</li><li>A small sound plays when the keeper scoops coals into the pot. It follows the same settings as the log sound.</li><li>Playing Spotify or Apple Music no longer mutes Campfire. It still goes quiet for calls and videos. A new switch in Settings, under Sound, turns this off: &quot;Keep playing alongside music apps&quot;.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.3.zip" length="43465020" type="application/octet-stream" sparkle:edSignature="mNfGA1M7+9Ckl9H99MoU+IrhyryEgqlEUE/QaCCfX0+egAQlle74e92I6CiA3tbxkX93YrZdWhOF1HD6fxJyCQ=="/>
+    </item>
+    <item>
       <title>Campfire 2.1.2</title>
       <pubDate>Tue, 08 Dec 2026 19:08:16 +0000</pubDate>
       <sparkle:version>581</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Everyone who comes home does something, and tells you about their things.</p><ul><li>Each of the ten people now has a job you can see, and it changes one rule. Nell mends a lamp each morning, Hana makes trips walk faster, Mira makes building quicker, Eira&#x27;s baking earns one more ember a day, and so on. Their page in the Book says what they do.</li><li>Once someone is home, they say something about each of their things in the Book, one thing an evening.</li><li>Lio puts a small hand-lettered sign beside each thing the light has found.</li><li>The People list shows each person&#x27;s job, and Today starts with what happened in the night.</li><li>An outpost whose lamp has gone out has dark windows too, and no home can stand against a light post.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.1.zip" length="43421360" type="application/octet-stream" sparkle:edSignature="2K96ecMfsqfj8gLgz3bHShVI0u5UPt0wuCIfGp4OvAQ2mMehiKKefh6Uj1MRSYYm8BwymX+qBc7TXyuVhoVmDQ=="/>
-    </item>
-    <item>
-      <title>Campfire 2.1.0</title>
-      <pubDate>Tue, 08 Dec 2026 17:46:19 +0000</pubDate>
-      <sparkle:version>573</sparkle:version>
-      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Embers: one thing to earn, a valley to light, and people to find in the fog.</p><ul><li>Focus now earns embers, kept in a clay pot by the fire. Embers are the only thing you spend. Wood, food, feasts, bonfires and gifts are gone.</li><li>In a break, flags mark what you can build. Sparks circling a spot show its cost. Tents, cabins, light posts, outposts, a bridge and more are all bought with embers.</li><li>The valley is much bigger, with real places in it: a spring, a quarry, a hollow oak, a fishing pool, old ruins and others.</li><li>A whole valley is lit by about sixteen lights now. A new light draws the fog back and uncovers something left behind from an ordinary day.</li><li>Torch trips walk toward landmarks at 25, 50 and 90 minutes of focus and bring back things that belonged to the people the fog took. A new Book tab keeps them.</li><li>People come home one way now: find three of someone&#x27;s four things, build them a bed, and the next trip goes and finds them.</li><li>Every night the day&#x27;s focus is weighed against your daily goal. Reach it and every lamp holds. Fall short and the pot burns embers to hold the far lamp, or it burns low. Rest days are never touched.</li><li>Your town is converted once when you update: everyone and every building you have stays, extra light posts come down and their embers go back in the pot.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.0.zip" length="43407198" type="application/octet-stream" sparkle:edSignature="rx8U7wkoldsjxbW5aFjwRtsC9rOcMrJ7C4q5GG9sqTFN6/yYajpr5csMkjoaROcmMSUwSxJxUsofiRNsiXMLAQ=="/>
     </item>
   </channel>
 </rss>
