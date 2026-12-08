@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.1.4</title>
+      <pubDate>Tue, 08 Dec 2026 21:31:02 +0000</pubDate>
+      <sparkle:version>590</sparkle:version>
+      <sparkle:shortVersionString>2.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Pegs and twine mark where you can build.</p><ul><li>The little flags are gone. A spot you can build on is now marked by two pegs with twine between them, as wide as the thing that will stand there.</li><li>The twine pulls taut when you choose the spot and hangs slack when the pot is short.</li><li>The pegs sit on the ground with everything else, so people walk in front of them, and they turn into the building site&#x27;s stakes when you pay.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.4.zip" length="43466629" type="application/octet-stream" sparkle:edSignature="YtA2Mvwsovj/IYJPH/BEPa9kZjkLZhlRJfkx+rNvP+CvZfBUnpqxcT8yZIwjke0IPenoIVNJg+0LmLdQ3nmvCA=="/>
+    </item>
+    <item>
       <title>Campfire 2.1.3</title>
       <pubDate>Tue, 08 Dec 2026 20:32:23 +0000</pubDate>
       <sparkle:version>585</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Build flags stay out of the fog, and the pot tells you when it is short.</p><ul><li>A build flag never shows out in the fog any more. If the spot is in the fog, its flag stands at the edge of what you can see.</li><li>When you pay for a light out in the fog, a small flame is carried out and set in the ground, so you can watch it being built.</li><li>The sparks round a spot show what you have: bright ones the pot can cover, dim ones it can&#x27;t.</li><li>Tapping something the pot can&#x27;t cover now blinks the dim sparks, shakes the pot, and tells you about how many more minutes of focus it needs.</li><li>Things in the Build list that are locked now say why when you press them.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.2.zip" length="43425494" type="application/octet-stream" sparkle:edSignature="L8U+htAA+3oJSrkwxlGTYPQVu2xppiBbj/twYBDO+a3m8Ua/FwREuRf8K6dzDldwJul+BxymWSZFlZyDkxE5Dw=="/>
-    </item>
-    <item>
-      <title>Campfire 2.1.1</title>
-      <pubDate>Tue, 08 Dec 2026 18:14:18 +0000</pubDate>
-      <sparkle:version>578</sparkle:version>
-      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Everyone who comes home does something, and tells you about their things.</p><ul><li>Each of the ten people now has a job you can see, and it changes one rule. Nell mends a lamp each morning, Hana makes trips walk faster, Mira makes building quicker, Eira&#x27;s baking earns one more ember a day, and so on. Their page in the Book says what they do.</li><li>Once someone is home, they say something about each of their things in the Book, one thing an evening.</li><li>Lio puts a small hand-lettered sign beside each thing the light has found.</li><li>The People list shows each person&#x27;s job, and Today starts with what happened in the night.</li><li>An outpost whose lamp has gone out has dark windows too, and no home can stand against a light post.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.1.zip" length="43421360" type="application/octet-stream" sparkle:edSignature="2K96ecMfsqfj8gLgz3bHShVI0u5UPt0wuCIfGp4OvAQ2mMehiKKefh6Uj1MRSYYm8BwymX+qBc7TXyuVhoVmDQ=="/>
     </item>
   </channel>
 </rss>
