@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.3</title>
+      <pubDate>Wed, 09 Dec 2026 02:34:03 +0000</pubDate>
+      <sparkle:version>613</sparkle:version>
+      <sparkle:shortVersionString>2.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A pot you can see into, and coals that move smoothly.</p><ul><li>The pot in the town is now drawn from the side, like the pot by the fire, with a front you can see through. The coals rest on its floor and pile up, so you can tell at a glance how full it is.</li><li>Paying answers at once. The first coal leaves the pot the moment you tap, and a payment is over in about half a second.</li><li>&quot;Not enough&quot; is quicker too: the empty slots blink straight away and the coals are back in the pot within about a second.</li><li>Coals, the pot and its pile now move smoothly instead of in steps. The coal that drops into the pot in the closed notch does too.</li><li>The pot comes down when you first choose a spot, so it is ready when you pay.</li><li>A tap is never ignored while the keeper is still carrying coals from your last payment. The coals arrive at once and the new tap is answered.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.3.zip" length="43504776" type="application/octet-stream" sparkle:edSignature="AyMj7or91xPp+dD1b7+cHgT+2dJwx0Cd1EGxTOYbMLO8m/Mr0Kx8f9nmUMRzOoz/yu9yPhnTI17RMtCklce4DA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.2</title>
       <pubDate>Wed, 09 Dec 2026 02:13:40 +0000</pubDate>
       <sparkle:version>610</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>See the coal drop in, and watch the pot pay.</p><ul><li>In the closed notch, when the ring of ten embers fills, a log goes on the fire and the last ember drops into a small pot beside the timer.</li><li>The ring, the log and the ember now land together, every ten minutes of focus. Minutes carry over from one session to the next.</li><li>In the open panel, a clay pot hangs at the top of the town when you choose something to pay for. You can see the coals in it.</li><li>Paying sends coals from the pot one at a time into the slots round the spot. If the pot is short, they fly out, the empty slots blink, and every coal drops back in.</li><li>Relighting a lamp, warming a ward stone and mending a wall pay the same way.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.1.zip" length="43495322" type="application/octet-stream" sparkle:edSignature="Bwt4GGd5f7n9BBWxyK1o7WoAI8aeGyEp50U/w4DdAGh9HNqNwmaGG8rZMyrq4QgcxPw4HdLynK7JfrRhrD8mDA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.0</title>
-      <pubDate>Wed, 09 Dec 2026 00:34:40 +0000</pubDate>
-      <sparkle:version>597</sparkle:version>
-      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The fog fights back.</p><ul><li>Every evening the fog rolls in against your outer lights. How hard it presses shows how the day went.</li><li>A day with no focus now puts your outermost light out. A short day burns embers from the pot to hold it. There is no limit: miss enough days and the fog reaches the fire.</li><li>If the fog reaches the fire, the fire goes out and everyone walks back into the fog. Your buildings, the Book and the pot stay. One session lights the fire again, and trips find people again as before.</li><li>About one evening in seven the fog is heavy. The morning line warns you. A missed day then costs two lights.</li><li>Ward stones and walls now defend: a ward stone takes a hit for the light beside it, and a wall holds the fog back until it has taken three.</li><li>Tap a dark lamp, a cold ward stone or a damaged wall to put it right from the pot. Otherwise a lamp burning low comes back after one good day, and a dark one after two in a row.</li><li>The closed notch shows how near the fog is: clear when it is far, fog at the edges as it closes in.</li><li>Rest days you set are always safe. So is a new town&#x27;s first week. A new switch on the rest-days page, &quot;Bank the fire while I&#x27;m away&quot;, keeps the fog off until your next session. Streak freezes keep your streak, not your lamps.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.0.zip" length="43482830" type="application/octet-stream" sparkle:edSignature="H/oO+0KJ+1tK8P8ONgwlHQ7O7Yl7wI/RHUpVdkDJ41MVsuIe0JEgxy71qcPj6WLeMA3yqR6JI8kuaYyM5barAA=="/>
     </item>
   </channel>
 </rss>
