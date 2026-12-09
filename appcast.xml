@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.7</title>
+      <pubDate>Wed, 09 Dec 2026 19:58:53 +0000</pubDate>
+      <sparkle:version>634</sparkle:version>
+      <sparkle:shortVersionString>2.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Keepsakes are keys.</p><ul><li>The brass key opens the chest in the roots. Once you hold the key and a light has found the chest, its lock glints: tap it. Inside are a book of pressed flowers and something of Eira&#x27;s.</li><li>Half a map shows a place past the lookout rock: a cairn on the ridge. With the bridge built, a long trip east can reach it.</li><li>The sealed letter is given to Eira the evening after she is home. She reads it at the fire, and for a week her oven gives its extra ember twice a day.</li><li>The cracked compass tells you which side the nearest hidden thing lies on, and roughly how far, on the Map and in the Focus tab. It never says what it is.</li><li>The well-house tag opens the door at the spring. Its dry store keeps charcoal, so a short day costs the pot one ember fewer.</li><li>The Book&#x27;s Keys page shows each key, what it opened, or what it still waits for.</li><li>Nothing new shows while you focus. Each moment waits for your break.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.7.zip" length="43538823" type="application/octet-stream" sparkle:edSignature="42chlCy1DeeMi6f8uugwqxgd3BSLffcjl/qoS9Q9ruquflLEHaS43Fsphc4Q2AFI4G3+lmGur1RA+WlaHUhTDw=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.6</title>
       <pubDate>Wed, 09 Dec 2026 18:35:47 +0000</pubDate>
       <sparkle:version>625</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The hanging pot behaves, and it belongs to the scene&#x27;s light.</p><ul><li>The hanging pot keeps one size. It no longer grows and shrinks with the town&#x27;s zoom, and it slips away when you zoom or pan.</li><li>An empty pot is empty. The small pot by the fire used to show two or three coals when you had none, and kept its old heap for a while after you paid. It now always matches what you hold.</li><li>The hanging pot shows only when you ask for it or need it: click the small pot by the fire to see it, and click again to send it up. It still comes down whenever you buy something.</li><li>Choosing a spot no longer enlarges the town, so you can buy in the small view and see the pot there.</li><li>The pot takes the light of the day: dawn, noon and dusk colour it, and at night its clay goes dark while its coals light the rim and belly.</li><li>At dusk and at night the pot throws a soft warm glow as it comes down, stronger the more embers it holds. The glow is only a picture and never clears fog.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.5.zip" length="43513639" type="application/octet-stream" sparkle:edSignature="u6UmUGBjxXNbCu014bTwO3h4JNxfxL1/gz7Umdj5+BEgcy1x8eMv35IYebJmuV3Xe+vjCvzUR+FyH1awtAKFAQ=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.4</title>
-      <pubDate>Wed, 09 Dec 2026 04:04:41 +0000</pubDate>
-      <sparkle:version>616</sparkle:version>
-      <sparkle:shortVersionString>2.2.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The pot is a real heap of coals, and a full pot spills.</p><ul><li>The coals in the pot now behave like loose coals. Each one falls in, bounces a little, rolls down the heap and settles. The heap shifts when the pot swings and drops when coals leave to pay.</li><li>The pot holds fifty embers. From about forty the coals heap above the rim, which is your warning.</li><li>When the pot is full, a new coal rolls off the heap, falls into the water with a hiss, and is lost. Spend before the pot fills.</li><li>A pot that already held more than fifty keeps them all. New coals spill until you have spent below fifty.</li><li>The pot spends less time on screen. In the town it goes back up about a second after you choose a spot or pay. In the closed notch the coal drop takes about a second and a half, down from two and a half.</li><li>The pot and the ring in the closed notch now fade smoothly instead of popping in and out. The flash when a payment completes is softer.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.4.zip" length="43509365" type="application/octet-stream" sparkle:edSignature="cDM7PCyAWZQgEq92hvoYgEnZlL+brWN1kIUWRkoVPlR15caivaLAjeFGbXVezn9FliSM79/NWxHokQECxXOqBg=="/>
     </item>
   </channel>
 </rss>
