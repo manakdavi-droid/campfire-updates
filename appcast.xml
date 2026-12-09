@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.2</title>
+      <pubDate>Wed, 09 Dec 2026 02:13:40 +0000</pubDate>
+      <sparkle:version>610</sparkle:version>
+      <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The fire lights what is near it.</p><ul><li>People, the dog, tents and the pot now catch the fire&#x27;s light on the side that faces it. The far side stays dark and cool.</li><li>Things near the fire throw short shadows along the ground, away from the flame.</li><li>The ground by the fire is warmer and brighter close in, and fades in steps further out.</li><li>Lamps and torches light what stands beside them in the same way. A lamp burning low lights a small pool. A dark lamp lights nothing.</li><li>The light breathes with the flame. With Reduce Motion on it stays steady.</li><li>If the fire has gone out, the camp stays cold and dark until you light it again.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.2.zip" length="43502255" type="application/octet-stream" sparkle:edSignature="Q/v1gizcHCzB/V7ZwcDBeihdMpyTPOHpOcsqut2RhMJhQHmF6yLZ51C/JyWfQFOHw6CwANcKjeUIm01NdOUsAQ=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.1</title>
       <pubDate>Wed, 09 Dec 2026 01:02:43 +0000</pubDate>
       <sparkle:version>600</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The fog fights back.</p><ul><li>Every evening the fog rolls in against your outer lights. How hard it presses shows how the day went.</li><li>A day with no focus now puts your outermost light out. A short day burns embers from the pot to hold it. There is no limit: miss enough days and the fog reaches the fire.</li><li>If the fog reaches the fire, the fire goes out and everyone walks back into the fog. Your buildings, the Book and the pot stay. One session lights the fire again, and trips find people again as before.</li><li>About one evening in seven the fog is heavy. The morning line warns you. A missed day then costs two lights.</li><li>Ward stones and walls now defend: a ward stone takes a hit for the light beside it, and a wall holds the fog back until it has taken three.</li><li>Tap a dark lamp, a cold ward stone or a damaged wall to put it right from the pot. Otherwise a lamp burning low comes back after one good day, and a dark one after two in a row.</li><li>The closed notch shows how near the fog is: clear when it is far, fog at the edges as it closes in.</li><li>Rest days you set are always safe. So is a new town&#x27;s first week. A new switch on the rest-days page, &quot;Bank the fire while I&#x27;m away&quot;, keeps the fog off until your next session. Streak freezes keep your streak, not your lamps.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.0.zip" length="43482830" type="application/octet-stream" sparkle:edSignature="H/oO+0KJ+1tK8P8ONgwlHQ7O7Yl7wI/RHUpVdkDJ41MVsuIe0JEgxy71qcPj6WLeMA3yqR6JI8kuaYyM5barAA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.1.4</title>
-      <pubDate>Tue, 08 Dec 2026 21:31:02 +0000</pubDate>
-      <sparkle:version>590</sparkle:version>
-      <sparkle:shortVersionString>2.1.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Pegs and twine mark where you can build.</p><ul><li>The little flags are gone. A spot you can build on is now marked by two pegs with twine between them, as wide as the thing that will stand there.</li><li>The twine pulls taut when you choose the spot and hangs slack when the pot is short.</li><li>The pegs sit on the ground with everything else, so people walk in front of them, and they turn into the building site&#x27;s stakes when you pay.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.4.zip" length="43466629" type="application/octet-stream" sparkle:edSignature="YtA2Mvwsovj/IYJPH/BEPa9kZjkLZhlRJfkx+rNvP+CvZfBUnpqxcT8yZIwjke0IPenoIVNJg+0LmLdQ3nmvCA=="/>
     </item>
   </channel>
 </rss>
