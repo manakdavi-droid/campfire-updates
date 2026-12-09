@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.5</title>
+      <pubDate>Wed, 09 Dec 2026 16:56:30 +0000</pubDate>
+      <sparkle:version>620</sparkle:version>
+      <sparkle:shortVersionString>2.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The hanging pot behaves, and it belongs to the scene&#x27;s light.</p><ul><li>The hanging pot keeps one size. It no longer grows and shrinks with the town&#x27;s zoom, and it slips away when you zoom or pan.</li><li>An empty pot is empty. The small pot by the fire used to show two or three coals when you had none, and kept its old heap for a while after you paid. It now always matches what you hold.</li><li>The hanging pot shows only when you ask for it or need it: click the small pot by the fire to see it, and click again to send it up. It still comes down whenever you buy something.</li><li>Choosing a spot no longer enlarges the town, so you can buy in the small view and see the pot there.</li><li>The pot takes the light of the day: dawn, noon and dusk colour it, and at night its clay goes dark while its coals light the rim and belly.</li><li>At dusk and at night the pot throws a soft warm glow as it comes down, stronger the more embers it holds. The glow is only a picture and never clears fog.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.5.zip" length="43513639" type="application/octet-stream" sparkle:edSignature="u6UmUGBjxXNbCu014bTwO3h4JNxfxL1/gz7Umdj5+BEgcy1x8eMv35IYebJmuV3Xe+vjCvzUR+FyH1awtAKFAQ=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.4</title>
       <pubDate>Wed, 09 Dec 2026 04:04:41 +0000</pubDate>
       <sparkle:version>616</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A pot you can see into, and coals that move smoothly.</p><ul><li>The pot in the town is now drawn from the side, like the pot by the fire, with a front you can see through. The coals rest on its floor and pile up, so you can tell at a glance how full it is.</li><li>Paying answers at once. The first coal leaves the pot the moment you tap, and a payment is over in about half a second.</li><li>&quot;Not enough&quot; is quicker too: the empty slots blink straight away and the coals are back in the pot within about a second.</li><li>Coals, the pot and its pile now move smoothly instead of in steps. The coal that drops into the pot in the closed notch does too.</li><li>The pot comes down when you first choose a spot, so it is ready when you pay.</li><li>A tap is never ignored while the keeper is still carrying coals from your last payment. The coals arrive at once and the new tap is answered.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.3.zip" length="43504776" type="application/octet-stream" sparkle:edSignature="AyMj7or91xPp+dD1b7+cHgT+2dJwx0Cd1EGxTOYbMLO8m/Mr0Kx8f9nmUMRzOoz/yu9yPhnTI17RMtCklce4DA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.2</title>
-      <pubDate>Wed, 09 Dec 2026 02:13:40 +0000</pubDate>
-      <sparkle:version>610</sparkle:version>
-      <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The fire lights what is near it.</p><ul><li>People, the dog, tents and the pot now catch the fire&#x27;s light on the side that faces it. The far side stays dark and cool.</li><li>Things near the fire throw short shadows along the ground, away from the flame.</li><li>The ground by the fire is warmer and brighter close in, and fades in steps further out.</li><li>Lamps and torches light what stands beside them in the same way. A lamp burning low lights a small pool. A dark lamp lights nothing.</li><li>The light breathes with the flame. With Reduce Motion on it stays steady.</li><li>If the fire has gone out, the camp stays cold and dark until you light it again.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.2.zip" length="43502255" type="application/octet-stream" sparkle:edSignature="Q/v1gizcHCzB/V7ZwcDBeihdMpyTPOHpOcsqut2RhMJhQHmF6yLZ51C/JyWfQFOHw6CwANcKjeUIm01NdOUsAQ=="/>
     </item>
   </channel>
 </rss>
