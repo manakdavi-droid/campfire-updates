@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.8</title>
+      <pubDate>Wed, 09 Dec 2026 20:19:06 +0000</pubDate>
+      <sparkle:version>638</sparkle:version>
+      <sparkle:shortVersionString>2.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Choices that close doors: two outposts at each place.</p><ul><li>Every place now offers two outposts. Tap a place&#x27;s marker and two cards appear, each with its picture, its name and one line. Pick one and pay from the pot. The other is then gone for good in this valley.</li><li>Eight new outposts: the spring shrine, the charcoal burner&#x27;s hut, the quarrymen&#x27;s bothy, the woodward&#x27;s lodge, the smokehouse, the hay barn, the gatehouse and the lamp-keeper&#x27;s hut.</li><li>Each outpost does one small thing while its light burns. One of each pair helps your trips, the other helps the camp: a bed, an ember now and then, a light that holds on a short day, or a place where the fog&#x27;s first step breaks.</li><li>The outposts you already have now do a small thing too. The Build list has a new Outposts part that says what each one does.</li><li>You choose the look of a torch or lantern post: three looks are offered at the spot. Tap one, then pay.</li><li>The cards work with the keyboard, and stay still with Reduce Motion.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.8.zip" length="43550391" type="application/octet-stream" sparkle:edSignature="q+mQDkP9UIp6c0tQm/ozKF3tBY4NvJojwQvK5vQlj1O+UdyxwQ2YvHeIeStJlxySZ+/Y9CjmawdJrr+PhBgSDA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.7</title>
       <pubDate>Wed, 09 Dec 2026 19:58:53 +0000</pubDate>
       <sparkle:version>634</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The evening fog is the valley&#x27;s own fog, and the firelight breathes.</p><ul><li>The evening fog is no longer a cloud picture laid in front of the town. It is the valley&#x27;s fog growing thicker and closer, shaped by slow drifting air, so it never looks the same twice.</li><li>It runs through the scene: trees, posts and builds at its edge sink into it gradually.</li><li>It comes in once, slowly, and then stands. It no longer rocks in and out, and it does not roll in again each time you open the town.</li><li>It creeps. Fog now drifts about a pixel or two a second.</li><li>It takes its colour from the sky and the fog behind it. At night it is dim, and it turns warm only where the fire or a lamp reaches it.</li><li>It lies on the land, with a soft foot at the bank and a faint reflection in the water. No hard line.</li><li>In the closed notch the fog is a soft cool grey veil closing in from each end.</li><li>The firelight breathes like a real fire: its reach, brightness and shadows follow the flame smoothly instead of snapping, so nothing near the fire seems to move.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.6.zip" length="43521346" type="application/octet-stream" sparkle:edSignature="8VTzBisergDLK0ujq1gSM0Q082iNeRaqoY3b2ajNmEWqmqEqGotB9WnEFzPlAChveKMzpHZjkbXuHuuy93abDw=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.5</title>
-      <pubDate>Wed, 09 Dec 2026 16:56:30 +0000</pubDate>
-      <sparkle:version>620</sparkle:version>
-      <sparkle:shortVersionString>2.2.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The hanging pot behaves, and it belongs to the scene&#x27;s light.</p><ul><li>The hanging pot keeps one size. It no longer grows and shrinks with the town&#x27;s zoom, and it slips away when you zoom or pan.</li><li>An empty pot is empty. The small pot by the fire used to show two or three coals when you had none, and kept its old heap for a while after you paid. It now always matches what you hold.</li><li>The hanging pot shows only when you ask for it or need it: click the small pot by the fire to see it, and click again to send it up. It still comes down whenever you buy something.</li><li>Choosing a spot no longer enlarges the town, so you can buy in the small view and see the pot there.</li><li>The pot takes the light of the day: dawn, noon and dusk colour it, and at night its clay goes dark while its coals light the rim and belly.</li><li>At dusk and at night the pot throws a soft warm glow as it comes down, stronger the more embers it holds. The glow is only a picture and never clears fog.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.5.zip" length="43513639" type="application/octet-stream" sparkle:edSignature="u6UmUGBjxXNbCu014bTwO3h4JNxfxL1/gz7Umdj5+BEgcy1x8eMv35IYebJmuV3Xe+vjCvzUR+FyH1awtAKFAQ=="/>
     </item>
   </channel>
 </rss>
