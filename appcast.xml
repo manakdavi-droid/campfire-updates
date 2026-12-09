@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.1</title>
+      <pubDate>Wed, 09 Dec 2026 01:02:43 +0000</pubDate>
+      <sparkle:version>600</sparkle:version>
+      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>See the coal drop in, and watch the pot pay.</p><ul><li>In the closed notch, when the ring of ten embers fills, a log goes on the fire and the last ember drops into a small pot beside the timer.</li><li>The ring, the log and the ember now land together, every ten minutes of focus. Minutes carry over from one session to the next.</li><li>In the open panel, a clay pot hangs at the top of the town when you choose something to pay for. You can see the coals in it.</li><li>Paying sends coals from the pot one at a time into the slots round the spot. If the pot is short, they fly out, the empty slots blink, and every coal drops back in.</li><li>Relighting a lamp, warming a ward stone and mending a wall pay the same way.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.1.zip" length="43495322" type="application/octet-stream" sparkle:edSignature="Bwt4GGd5f7n9BBWxyK1o7WoAI8aeGyEp50U/w4DdAGh9HNqNwmaGG8rZMyrq4QgcxPw4HdLynK7JfrRhrD8mDA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.0</title>
       <pubDate>Wed, 09 Dec 2026 00:34:40 +0000</pubDate>
       <sparkle:version>597</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Pegs and twine mark where you can build.</p><ul><li>The little flags are gone. A spot you can build on is now marked by two pegs with twine between them, as wide as the thing that will stand there.</li><li>The twine pulls taut when you choose the spot and hangs slack when the pot is short.</li><li>The pegs sit on the ground with everything else, so people walk in front of them, and they turn into the building site&#x27;s stakes when you pay.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.4.zip" length="43466629" type="application/octet-stream" sparkle:edSignature="YtA2Mvwsovj/IYJPH/BEPa9kZjkLZhlRJfkx+rNvP+CvZfBUnpqxcT8yZIwjke0IPenoIVNJg+0LmLdQ3nmvCA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.1.3</title>
-      <pubDate>Tue, 08 Dec 2026 20:32:23 +0000</pubDate>
-      <sparkle:version>585</sparkle:version>
-      <sparkle:shortVersionString>2.1.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The traveller stays put, coals make a sound, and music no longer mutes the game.</p><ul><li>Whoever carries the torch is now in one place whether the notch is open or closed. They no longer run back when you close it and out again when you open it.</li><li>The traveller reaches a landmark exactly when the line says the minutes are up.</li><li>A small sound plays when the keeper scoops coals into the pot. It follows the same settings as the log sound.</li><li>Playing Spotify or Apple Music no longer mutes Campfire. It still goes quiet for calls and videos. A new switch in Settings, under Sound, turns this off: &quot;Keep playing alongside music apps&quot;.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.1.3.zip" length="43465020" type="application/octet-stream" sparkle:edSignature="mNfGA1M7+9Ckl9H99MoU+IrhyryEgqlEUE/QaCCfX0+egAQlle74e92I6CiA3tbxkX93YrZdWhOF1HD6fxJyCQ=="/>
     </item>
   </channel>
 </rss>
