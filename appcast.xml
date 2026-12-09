@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.6</title>
+      <pubDate>Wed, 09 Dec 2026 18:35:47 +0000</pubDate>
+      <sparkle:version>625</sparkle:version>
+      <sparkle:shortVersionString>2.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The evening fog is the valley&#x27;s own fog, and the firelight breathes.</p><ul><li>The evening fog is no longer a cloud picture laid in front of the town. It is the valley&#x27;s fog growing thicker and closer, shaped by slow drifting air, so it never looks the same twice.</li><li>It runs through the scene: trees, posts and builds at its edge sink into it gradually.</li><li>It comes in once, slowly, and then stands. It no longer rocks in and out, and it does not roll in again each time you open the town.</li><li>It creeps. Fog now drifts about a pixel or two a second.</li><li>It takes its colour from the sky and the fog behind it. At night it is dim, and it turns warm only where the fire or a lamp reaches it.</li><li>It lies on the land, with a soft foot at the bank and a faint reflection in the water. No hard line.</li><li>In the closed notch the fog is a soft cool grey veil closing in from each end.</li><li>The firelight breathes like a real fire: its reach, brightness and shadows follow the flame smoothly instead of snapping, so nothing near the fire seems to move.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.6.zip" length="43521346" type="application/octet-stream" sparkle:edSignature="8VTzBisergDLK0ujq1gSM0Q082iNeRaqoY3b2ajNmEWqmqEqGotB9WnEFzPlAChveKMzpHZjkbXuHuuy93abDw=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.5</title>
       <pubDate>Wed, 09 Dec 2026 16:56:30 +0000</pubDate>
       <sparkle:version>620</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The pot is a real heap of coals, and a full pot spills.</p><ul><li>The coals in the pot now behave like loose coals. Each one falls in, bounces a little, rolls down the heap and settles. The heap shifts when the pot swings and drops when coals leave to pay.</li><li>The pot holds fifty embers. From about forty the coals heap above the rim, which is your warning.</li><li>When the pot is full, a new coal rolls off the heap, falls into the water with a hiss, and is lost. Spend before the pot fills.</li><li>A pot that already held more than fifty keeps them all. New coals spill until you have spent below fifty.</li><li>The pot spends less time on screen. In the town it goes back up about a second after you choose a spot or pay. In the closed notch the coal drop takes about a second and a half, down from two and a half.</li><li>The pot and the ring in the closed notch now fade smoothly instead of popping in and out. The flash when a payment completes is softer.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.4.zip" length="43509365" type="application/octet-stream" sparkle:edSignature="cDM7PCyAWZQgEq92hvoYgEnZlL+brWN1kIUWRkoVPlR15caivaLAjeFGbXVezn9FliSM79/NWxHokQECxXOqBg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.3</title>
-      <pubDate>Wed, 09 Dec 2026 02:34:03 +0000</pubDate>
-      <sparkle:version>613</sparkle:version>
-      <sparkle:shortVersionString>2.2.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A pot you can see into, and coals that move smoothly.</p><ul><li>The pot in the town is now drawn from the side, like the pot by the fire, with a front you can see through. The coals rest on its floor and pile up, so you can tell at a glance how full it is.</li><li>Paying answers at once. The first coal leaves the pot the moment you tap, and a payment is over in about half a second.</li><li>&quot;Not enough&quot; is quicker too: the empty slots blink straight away and the coals are back in the pot within about a second.</li><li>Coals, the pot and its pile now move smoothly instead of in steps. The coal that drops into the pot in the closed notch does too.</li><li>The pot comes down when you first choose a spot, so it is ready when you pay.</li><li>A tap is never ignored while the keeper is still carrying coals from your last payment. The coals arrive at once and the new tap is answered.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.3.zip" length="43504776" type="application/octet-stream" sparkle:edSignature="AyMj7or91xPp+dD1b7+cHgT+2dJwx0Cd1EGxTOYbMLO8m/Mr0Kx8f9nmUMRzOoz/yu9yPhnTI17RMtCklce4DA=="/>
     </item>
   </channel>
 </rss>
