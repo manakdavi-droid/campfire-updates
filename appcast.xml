@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.9</title>
+      <pubDate>Thu, 10 Dec 2026 01:00:49 +0000</pubDate>
+      <sparkle:version>643</sparkle:version>
+      <sparkle:shortVersionString>2.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>People come home at an even pace, and the beacon waits for them.</p><ul><li>The trips now follow one person&#x27;s trail at a time. Their things turn up far more often until they can be looked for, then the trail moves to the next person. Someone new comes home every few days instead of nobody for weeks and then a crowd.</li><li>The Book says how near each person is, in words. For example: &quot;Lately the trips keep crossing Hana&#x27;s trail. One more of her things and she can be looked for.&quot; It also says when what is left lies further out than a short walk.</li><li>A dry spell is shorter. After five trips with nothing new, the next one is sure to bring something, and it is something of the person whose trail you are on.</li><li>Short timers work properly. The first landmark is as far as one full session of yours, down to 15 minutes, so a 15 or 20 minute round always reaches it. The further landmarks come closer by the same share.</li><li>The beacon cannot be raised until everyone is home. Its row and its site say who it waits for. When the last person comes home, their card says the beacon can be raised now.</li><li>A beacon you have already lit or started paying for stays as it is.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.9.zip" length="43553907" type="application/octet-stream" sparkle:edSignature="ovRNcp6H5XwS1KecD+vTiTgoA7tZPe1P9dDGlac0jsJZMRFbEuCkkopa+3AVTLObzu9p6bCyDEwawS9n76ncBg=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.8</title>
       <pubDate>Wed, 09 Dec 2026 20:19:06 +0000</pubDate>
       <sparkle:version>638</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Keepsakes are keys.</p><ul><li>The brass key opens the chest in the roots. Once you hold the key and a light has found the chest, its lock glints: tap it. Inside are a book of pressed flowers and something of Eira&#x27;s.</li><li>Half a map shows a place past the lookout rock: a cairn on the ridge. With the bridge built, a long trip east can reach it.</li><li>The sealed letter is given to Eira the evening after she is home. She reads it at the fire, and for a week her oven gives its extra ember twice a day.</li><li>The cracked compass tells you which side the nearest hidden thing lies on, and roughly how far, on the Map and in the Focus tab. It never says what it is.</li><li>The well-house tag opens the door at the spring. Its dry store keeps charcoal, so a short day costs the pot one ember fewer.</li><li>The Book&#x27;s Keys page shows each key, what it opened, or what it still waits for.</li><li>Nothing new shows while you focus. Each moment waits for your break.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.7.zip" length="43538823" type="application/octet-stream" sparkle:edSignature="42chlCy1DeeMi6f8uugwqxgd3BSLffcjl/qoS9Q9ruquflLEHaS43Fsphc4Q2AFI4G3+lmGur1RA+WlaHUhTDw=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.6</title>
-      <pubDate>Wed, 09 Dec 2026 18:35:47 +0000</pubDate>
-      <sparkle:version>625</sparkle:version>
-      <sparkle:shortVersionString>2.2.6</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The evening fog is the valley&#x27;s own fog, and the firelight breathes.</p><ul><li>The evening fog is no longer a cloud picture laid in front of the town. It is the valley&#x27;s fog growing thicker and closer, shaped by slow drifting air, so it never looks the same twice.</li><li>It runs through the scene: trees, posts and builds at its edge sink into it gradually.</li><li>It comes in once, slowly, and then stands. It no longer rocks in and out, and it does not roll in again each time you open the town.</li><li>It creeps. Fog now drifts about a pixel or two a second.</li><li>It takes its colour from the sky and the fog behind it. At night it is dim, and it turns warm only where the fire or a lamp reaches it.</li><li>It lies on the land, with a soft foot at the bank and a faint reflection in the water. No hard line.</li><li>In the closed notch the fog is a soft cool grey veil closing in from each end.</li><li>The firelight breathes like a real fire: its reach, brightness and shadows follow the flame smoothly instead of snapping, so nothing near the fire seems to move.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.6.zip" length="43521346" type="application/octet-stream" sparkle:edSignature="8VTzBisergDLK0ujq1gSM0Q082iNeRaqoY3b2ajNmEWqmqEqGotB9WnEFzPlAChveKMzpHZjkbXuHuuy93abDw=="/>
     </item>
   </channel>
 </rss>
