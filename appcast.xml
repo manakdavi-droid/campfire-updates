@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.11</title>
+      <pubDate>Thu, 10 Dec 2026 07:22:28 +0000</pubDate>
+      <sparkle:version>687</sparkle:version>
+      <sparkle:shortVersionString>2.2.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The fog moves one way, and lighting the beacon is a moment.</p><ul><li>The evening fog only ever drifts one way, slowly. It no longer comes up to the light and pulls back on a good day, and it never creeps in against its own drift. The closed notch shows no fog of its own: it is only a window onto the valley.</li><li>The fog&#x27;s shape no longer changes every half minute, and its warm tint near a light holds steady.</li><li>Eyes in the fog. At dusk and at night, where the fog still stands, you may see a pair of pale eyes for someone who is still out there. They fade with the fog and are gone wherever it has lifted.</li><li>Lighting the beacon is now a moment of about 45 seconds: the flame catches, the valley goes quiet, the fog lifts, and the people look up. The Chronicle keeps its lines and can play it again.</li><li>A valley whose beacon is lit is kept. The fog does not come back, no lamp is lost at night, and the fire never falls there.</li><li>If your beacon was already lit, the moment plays once the next time you open the town.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.11.zip" length="43601775" type="application/octet-stream" sparkle:edSignature="smVyAAyAqvbnk2F8SWTb73KMcaoX876Qk7OqBb8o4rNU+Ok8BiD9Nsbr7agSu6sOPDAei4Ads/f02ekLiLbqDg=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.10</title>
       <pubDate>Thu, 10 Dec 2026 02:41:58 +0000</pubDate>
       <sparkle:version>648</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>People come home at an even pace, and the beacon waits for them.</p><ul><li>The trips now follow one person&#x27;s trail at a time. Their things turn up far more often until they can be looked for, then the trail moves to the next person. Someone new comes home every few days instead of nobody for weeks and then a crowd.</li><li>The Book says how near each person is, in words. For example: &quot;Lately the trips keep crossing Hana&#x27;s trail. One more of her things and she can be looked for.&quot; It also says when what is left lies further out than a short walk.</li><li>A dry spell is shorter. After five trips with nothing new, the next one is sure to bring something, and it is something of the person whose trail you are on.</li><li>Short timers work properly. The first landmark is as far as one full session of yours, down to 15 minutes, so a 15 or 20 minute round always reaches it. The further landmarks come closer by the same share.</li><li>The beacon cannot be raised until everyone is home. Its row and its site say who it waits for. When the last person comes home, their card says the beacon can be raised now.</li><li>A beacon you have already lit or started paying for stays as it is.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.9.zip" length="43553907" type="application/octet-stream" sparkle:edSignature="ovRNcp6H5XwS1KecD+vTiTgoA7tZPe1P9dDGlac0jsJZMRFbEuCkkopa+3AVTLObzu9p6bCyDEwawS9n76ncBg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.8</title>
-      <pubDate>Wed, 09 Dec 2026 20:19:06 +0000</pubDate>
-      <sparkle:version>638</sparkle:version>
-      <sparkle:shortVersionString>2.2.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Choices that close doors: two outposts at each place.</p><ul><li>Every place now offers two outposts. Tap a place&#x27;s marker and two cards appear, each with its picture, its name and one line. Pick one and pay from the pot. The other is then gone for good in this valley.</li><li>Eight new outposts: the spring shrine, the charcoal burner&#x27;s hut, the quarrymen&#x27;s bothy, the woodward&#x27;s lodge, the smokehouse, the hay barn, the gatehouse and the lamp-keeper&#x27;s hut.</li><li>Each outpost does one small thing while its light burns. One of each pair helps your trips, the other helps the camp: a bed, an ember now and then, a light that holds on a short day, or a place where the fog&#x27;s first step breaks.</li><li>The outposts you already have now do a small thing too. The Build list has a new Outposts part that says what each one does.</li><li>You choose the look of a torch or lantern post: three looks are offered at the spot. Tap one, then pay.</li><li>The cards work with the keyboard, and stay still with Reduce Motion.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.8.zip" length="43550391" type="application/octet-stream" sparkle:edSignature="q+mQDkP9UIp6c0tQm/ozKF3tBY4NvJojwQvK5vQlj1O+UdyxwQ2YvHeIeStJlxySZ+/Y9CjmawdJrr+PhBgSDA=="/>
     </item>
   </channel>
 </rss>
