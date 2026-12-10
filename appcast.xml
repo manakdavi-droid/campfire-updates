@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.10</title>
+      <pubDate>Thu, 10 Dec 2026 02:41:58 +0000</pubDate>
+      <sparkle:version>648</sparkle:version>
+      <sparkle:shortVersionString>2.2.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Build list stays readable.</p><ul><li>A build that costs many embers no longer squeezes its own name. Its coals now sit under the name and line, in tidy rows of ten, lit coals first.</li><li>The beacon&#x27;s row used to lose its name entirely once you had started paying for it. It reads properly now.</li><li>Small prices stay on the right, as before.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.10.zip" length="43554414" type="application/octet-stream" sparkle:edSignature="kGdKT5Fc/kky0OPJSbP0dP/X/MkwZp5LPOkGHND6b6w4rrUMRFomOgXMZd84TVr0NoEebAdLs2YneVJ9ENguDw=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.9</title>
       <pubDate>Thu, 10 Dec 2026 01:00:49 +0000</pubDate>
       <sparkle:version>643</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Choices that close doors: two outposts at each place.</p><ul><li>Every place now offers two outposts. Tap a place&#x27;s marker and two cards appear, each with its picture, its name and one line. Pick one and pay from the pot. The other is then gone for good in this valley.</li><li>Eight new outposts: the spring shrine, the charcoal burner&#x27;s hut, the quarrymen&#x27;s bothy, the woodward&#x27;s lodge, the smokehouse, the hay barn, the gatehouse and the lamp-keeper&#x27;s hut.</li><li>Each outpost does one small thing while its light burns. One of each pair helps your trips, the other helps the camp: a bed, an ember now and then, a light that holds on a short day, or a place where the fog&#x27;s first step breaks.</li><li>The outposts you already have now do a small thing too. The Build list has a new Outposts part that says what each one does.</li><li>You choose the look of a torch or lantern post: three looks are offered at the spot. Tap one, then pay.</li><li>The cards work with the keyboard, and stay still with Reduce Motion.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.8.zip" length="43550391" type="application/octet-stream" sparkle:edSignature="q+mQDkP9UIp6c0tQm/ozKF3tBY4NvJojwQvK5vQlj1O+UdyxwQ2YvHeIeStJlxySZ+/Y9CjmawdJrr+PhBgSDA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.7</title>
-      <pubDate>Wed, 09 Dec 2026 19:58:53 +0000</pubDate>
-      <sparkle:version>634</sparkle:version>
-      <sparkle:shortVersionString>2.2.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Keepsakes are keys.</p><ul><li>The brass key opens the chest in the roots. Once you hold the key and a light has found the chest, its lock glints: tap it. Inside are a book of pressed flowers and something of Eira&#x27;s.</li><li>Half a map shows a place past the lookout rock: a cairn on the ridge. With the bridge built, a long trip east can reach it.</li><li>The sealed letter is given to Eira the evening after she is home. She reads it at the fire, and for a week her oven gives its extra ember twice a day.</li><li>The cracked compass tells you which side the nearest hidden thing lies on, and roughly how far, on the Map and in the Focus tab. It never says what it is.</li><li>The well-house tag opens the door at the spring. Its dry store keeps charcoal, so a short day costs the pot one ember fewer.</li><li>The Book&#x27;s Keys page shows each key, what it opened, or what it still waits for.</li><li>Nothing new shows while you focus. Each moment waits for your break.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.7.zip" length="43538823" type="application/octet-stream" sparkle:edSignature="42chlCy1DeeMi6f8uugwqxgd3BSLffcjl/qoS9Q9ruquflLEHaS43Fsphc4Q2AFI4G3+lmGur1RA+WlaHUhTDw=="/>
     </item>
   </channel>
 </rss>
