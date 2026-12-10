@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.12</title>
+      <pubDate>Thu, 10 Dec 2026 19:36:49 +0000</pubDate>
+      <sparkle:version>697</sparkle:version>
+      <sparkle:shortVersionString>2.2.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Nobody is named before they come home.</p><ul><li>The Book no longer lists the lost people by name. Until someone comes home they are known only by their things: &quot;whoever sharpened the pencil stub&quot;, &quot;the owner of the dented kettle lid&quot;.</li><li>People with nothing found yet are not listed at all. The Book only says more are still out there.</li><li>The homecoming card is where you learn the name: &quot;The kettle lid was Nell&#x27;s.&quot; Their page in the Book becomes theirs from then on.</li><li>The same holds everywhere else a name used to slip out early: the trip line on the Focus tab, the beacon&#x27;s wait line, tips, and what people at home say about each other.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.12.zip" length="43604866" type="application/octet-stream" sparkle:edSignature="1o/Y0DgrL2JD0wynpKe35YMrpBjeDbrLT1+CFTU2FGZw8K/Vq+jB9cmQdagGtG44MNVYfW/yxKRE+CeO9ehCCQ=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.11</title>
       <pubDate>Thu, 10 Dec 2026 07:22:28 +0000</pubDate>
       <sparkle:version>687</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The Build list stays readable.</p><ul><li>A build that costs many embers no longer squeezes its own name. Its coals now sit under the name and line, in tidy rows of ten, lit coals first.</li><li>The beacon&#x27;s row used to lose its name entirely once you had started paying for it. It reads properly now.</li><li>Small prices stay on the right, as before.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.10.zip" length="43554414" type="application/octet-stream" sparkle:edSignature="kGdKT5Fc/kky0OPJSbP0dP/X/MkwZp5LPOkGHND6b6w4rrUMRFomOgXMZd84TVr0NoEebAdLs2YneVJ9ENguDw=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.9</title>
-      <pubDate>Thu, 10 Dec 2026 01:00:49 +0000</pubDate>
-      <sparkle:version>643</sparkle:version>
-      <sparkle:shortVersionString>2.2.9</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>People come home at an even pace, and the beacon waits for them.</p><ul><li>The trips now follow one person&#x27;s trail at a time. Their things turn up far more often until they can be looked for, then the trail moves to the next person. Someone new comes home every few days instead of nobody for weeks and then a crowd.</li><li>The Book says how near each person is, in words. For example: &quot;Lately the trips keep crossing Hana&#x27;s trail. One more of her things and she can be looked for.&quot; It also says when what is left lies further out than a short walk.</li><li>A dry spell is shorter. After five trips with nothing new, the next one is sure to bring something, and it is something of the person whose trail you are on.</li><li>Short timers work properly. The first landmark is as far as one full session of yours, down to 15 minutes, so a 15 or 20 minute round always reaches it. The further landmarks come closer by the same share.</li><li>The beacon cannot be raised until everyone is home. Its row and its site say who it waits for. When the last person comes home, their card says the beacon can be raised now.</li><li>A beacon you have already lit or started paying for stays as it is.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.9.zip" length="43553907" type="application/octet-stream" sparkle:edSignature="ovRNcp6H5XwS1KecD+vTiTgoA7tZPe1P9dDGlac0jsJZMRFbEuCkkopa+3AVTLObzu9p6bCyDEwawS9n76ncBg=="/>
     </item>
   </channel>
 </rss>
