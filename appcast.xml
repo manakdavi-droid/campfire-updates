@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.15</title>
+      <pubDate>Fri, 11 Dec 2026 22:26:02 +0000</pubDate>
+      <sparkle:version>772</sparkle:version>
+      <sparkle:shortVersionString>2.2.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Building gets simpler.</p><ul><li>People come home whether or not a home is ready. Someone without a home sleeps on a bedroll by the fire and still does their job.</li><li>A tent is only offered when someone needs one, and its line says who it is for. A home someone lives in has its lantern lit at night.</li><li>Builds are quicker: 10 focus minutes for small ones, 20 for larger ones, 60 for the beacon. A build already under way keeps its share of progress.</li><li>Stone walls are gone. If your town had one, its embers are back in the pot.</li><li>More tents can now grow into cabins.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.15.zip" length="43649540" type="application/octet-stream" sparkle:edSignature="Tqc9fUhnUDQGn8j8/XzUDjLkLIogbWz4yDk4IkMcFnwxrEyHlPfmVjtQ0AlFcBgUIUfSSXj1UY103UjoZbXYCg=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.14</title>
       <pubDate>Fri, 11 Dec 2026 21:58:52 +0000</pubDate>
       <sparkle:version>759</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The Town menu, quicker settings, and a round of fixes.</p><ul><li>The Town tab has a new look. Its buttons sit on a wooden rail under the town, and Build, People and Today open as solid boards at the side. Each build shows its own small picture. Pointing at a build slides the town to its spot.</li><li>The Build list only shows builds you have unlocked. Old retired projects no longer appear.</li><li>A build&#x27;s marker now stands exactly where the build goes up. You can no longer pay twice for the same torch post.</li><li>Today&#x27;s goal: click &quot;Today&quot; on the Focus tab to change it with one big number, just for today if you like. Rest days: click the small calendar and pick the days you want off.</li><li>Sound is split into Music, Town and Effects from the speaker button. On a Pomodoro profile you can change the session length from the Focus tab, and skip a break.</li><li>People warming their hands at the fire hold their arms out properly. With no bridge, people wade the river and never walk on the water. On a trip, people search as they go.</li><li>Every line of talk makes its sound from the first one.</li><li>Builds and lights now face either way, come in more versions, sit in worn ground, and glow from their own windows at night. The tree hollow, cairn, torch tree, reed torch and shrine are redrawn.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.13.zip" length="43647182" type="application/octet-stream" sparkle:edSignature="GFfHwkSvQT/AMb/jQ5nbEV7OyaCvaLPjlbK6mYIIEE6jSOAB2QNuKmJ9QqDlYCjcUwRgmvJrhQlmWee7a14VAg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.12</title>
-      <pubDate>Thu, 10 Dec 2026 19:36:49 +0000</pubDate>
-      <sparkle:version>697</sparkle:version>
-      <sparkle:shortVersionString>2.2.12</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Nobody is named before they come home.</p><ul><li>The Book no longer lists the lost people by name. Until someone comes home they are known only by their things: &quot;whoever sharpened the pencil stub&quot;, &quot;the owner of the dented kettle lid&quot;.</li><li>People with nothing found yet are not listed at all. The Book only says more are still out there.</li><li>The homecoming card is where you learn the name: &quot;The kettle lid was Nell&#x27;s.&quot; Their page in the Book becomes theirs from then on.</li><li>The same holds everywhere else a name used to slip out early: the trip line on the Focus tab, the beacon&#x27;s wait line, tips, and what people at home say about each other.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.12.zip" length="43604866" type="application/octet-stream" sparkle:edSignature="1o/Y0DgrL2JD0wynpKe35YMrpBjeDbrLT1+CFTU2FGZw8K/Vq+jB9cmQdagGtG44MNVYfW/yxKRE+CeO9ehCCQ=="/>
     </item>
   </channel>
 </rss>
