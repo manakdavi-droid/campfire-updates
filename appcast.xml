@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.13</title>
+      <pubDate>Fri, 11 Dec 2026 02:55:47 +0000</pubDate>
+      <sparkle:version>755</sparkle:version>
+      <sparkle:shortVersionString>2.2.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Town menu, quicker settings, and a round of fixes.</p><ul><li>The Town tab has a new look. Its buttons sit on a wooden rail under the town, and Build, People and Today open as solid boards at the side. Each build shows its own small picture. Pointing at a build slides the town to its spot.</li><li>The Build list only shows builds you have unlocked. Old retired projects no longer appear.</li><li>A build&#x27;s marker now stands exactly where the build goes up. You can no longer pay twice for the same torch post.</li><li>Today&#x27;s goal: click &quot;Today&quot; on the Focus tab to change it with one big number, just for today if you like. Rest days: click the small calendar and pick the days you want off.</li><li>Sound is split into Music, Town and Effects from the speaker button. On a Pomodoro profile you can change the session length from the Focus tab, and skip a break.</li><li>People warming their hands at the fire hold their arms out properly. With no bridge, people wade the river and never walk on the water. On a trip, people search as they go.</li><li>Every line of talk makes its sound from the first one.</li><li>Builds and lights now face either way, come in more versions, sit in worn ground, and glow from their own windows at night. The tree hollow, cairn, torch tree, reed torch and shrine are redrawn.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.13.zip" length="43647182" type="application/octet-stream" sparkle:edSignature="GFfHwkSvQT/AMb/jQ5nbEV7OyaCvaLPjlbK6mYIIEE6jSOAB2QNuKmJ9QqDlYCjcUwRgmvJrhQlmWee7a14VAg=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.12</title>
       <pubDate>Thu, 10 Dec 2026 19:36:49 +0000</pubDate>
       <sparkle:version>697</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The fog moves one way, and lighting the beacon is a moment.</p><ul><li>The evening fog only ever drifts one way, slowly. It no longer comes up to the light and pulls back on a good day, and it never creeps in against its own drift. The closed notch shows no fog of its own: it is only a window onto the valley.</li><li>The fog&#x27;s shape no longer changes every half minute, and its warm tint near a light holds steady.</li><li>Eyes in the fog. At dusk and at night, where the fog still stands, you may see a pair of pale eyes for someone who is still out there. They fade with the fog and are gone wherever it has lifted.</li><li>Lighting the beacon is now a moment of about 45 seconds: the flame catches, the valley goes quiet, the fog lifts, and the people look up. The Chronicle keeps its lines and can play it again.</li><li>A valley whose beacon is lit is kept. The fog does not come back, no lamp is lost at night, and the fire never falls there.</li><li>If your beacon was already lit, the moment plays once the next time you open the town.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.11.zip" length="43601775" type="application/octet-stream" sparkle:edSignature="smVyAAyAqvbnk2F8SWTb73KMcaoX876Qk7OqBb8o4rNU+Ok8BiD9Nsbr7agSu6sOPDAei4Ads/f02ekLiLbqDg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.10</title>
-      <pubDate>Thu, 10 Dec 2026 02:41:58 +0000</pubDate>
-      <sparkle:version>648</sparkle:version>
-      <sparkle:shortVersionString>2.2.10</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The Build list stays readable.</p><ul><li>A build that costs many embers no longer squeezes its own name. Its coals now sit under the name and line, in tidy rows of ten, lit coals first.</li><li>The beacon&#x27;s row used to lose its name entirely once you had started paying for it. It reads properly now.</li><li>Small prices stay on the right, as before.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.10.zip" length="43554414" type="application/octet-stream" sparkle:edSignature="kGdKT5Fc/kky0OPJSbP0dP/X/MkwZp5LPOkGHND6b6w4rrUMRFomOgXMZd84TVr0NoEebAdLs2YneVJ9ENguDw=="/>
     </item>
   </channel>
 </rss>
