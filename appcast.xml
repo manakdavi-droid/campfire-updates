@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.14</title>
+      <pubDate>Fri, 11 Dec 2026 21:58:52 +0000</pubDate>
+      <sparkle:version>759</sparkle:version>
+      <sparkle:shortVersionString>2.2.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Sound fix.</p><ul><li>If Campfire was muted when it updated to 2.2.13, the fire, river and music stayed off afterwards, while the speaker showed sound as on. They come back on with this update.</li><li>An old mute now becomes &quot;All sound off&quot;, so one click on the speaker&#x27;s All sound switch brings everything back.</li><li>People&#x27;s voices are never louder than they were before, even with the Town volume turned up.</li><li>Campfire and Campfire Dev no longer mute each other when both are running.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.14.zip" length="43648322" type="application/octet-stream" sparkle:edSignature="Bj6ucOSFkdc/28+fjP+InOp7TYwgtbTfOcpPpujUWKqU1KQ9eZJFbuq/OiBgo5aB1JNOdtd54oCey1QqGTRTBA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.13</title>
       <pubDate>Fri, 11 Dec 2026 02:55:47 +0000</pubDate>
       <sparkle:version>755</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Nobody is named before they come home.</p><ul><li>The Book no longer lists the lost people by name. Until someone comes home they are known only by their things: &quot;whoever sharpened the pencil stub&quot;, &quot;the owner of the dented kettle lid&quot;.</li><li>People with nothing found yet are not listed at all. The Book only says more are still out there.</li><li>The homecoming card is where you learn the name: &quot;The kettle lid was Nell&#x27;s.&quot; Their page in the Book becomes theirs from then on.</li><li>The same holds everywhere else a name used to slip out early: the trip line on the Focus tab, the beacon&#x27;s wait line, tips, and what people at home say about each other.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.12.zip" length="43604866" type="application/octet-stream" sparkle:edSignature="1o/Y0DgrL2JD0wynpKe35YMrpBjeDbrLT1+CFTU2FGZw8K/Vq+jB9cmQdagGtG44MNVYfW/yxKRE+CeO9ehCCQ=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.11</title>
-      <pubDate>Thu, 10 Dec 2026 07:22:28 +0000</pubDate>
-      <sparkle:version>687</sparkle:version>
-      <sparkle:shortVersionString>2.2.11</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The fog moves one way, and lighting the beacon is a moment.</p><ul><li>The evening fog only ever drifts one way, slowly. It no longer comes up to the light and pulls back on a good day, and it never creeps in against its own drift. The closed notch shows no fog of its own: it is only a window onto the valley.</li><li>The fog&#x27;s shape no longer changes every half minute, and its warm tint near a light holds steady.</li><li>Eyes in the fog. At dusk and at night, where the fog still stands, you may see a pair of pale eyes for someone who is still out there. They fade with the fog and are gone wherever it has lifted.</li><li>Lighting the beacon is now a moment of about 45 seconds: the flame catches, the valley goes quiet, the fog lifts, and the people look up. The Chronicle keeps its lines and can play it again.</li><li>A valley whose beacon is lit is kept. The fog does not come back, no lamp is lost at night, and the fire never falls there.</li><li>If your beacon was already lit, the moment plays once the next time you open the town.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.11.zip" length="43601775" type="application/octet-stream" sparkle:edSignature="smVyAAyAqvbnk2F8SWTb73KMcaoX876Qk7OqBb8o4rNU+Ok8BiD9Nsbr7agSu6sOPDAei4Ads/f02ekLiLbqDg=="/>
     </item>
   </channel>
 </rss>
