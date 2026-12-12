@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.18</title>
+      <pubDate>Sat, 12 Dec 2026 17:05:16 +0000</pubDate>
+      <sparkle:version>793</sparkle:version>
+      <sparkle:shortVersionString>2.2.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A clearer Build list.</p><ul><li>Anything you have paid for now sits in a &quot;Being built&quot; group at the top, with a bar and how much focus is left. Paying moves the row there at once, so you can always tell you paid.</li><li>Prices are a small number beside one ember: bright when the pot can pay, grey when it cannot. The orange blobs are gone.</li><li>One flat bar style for everything that fills.</li><li>Fewer words: the intro line goes after your first build, and the &quot;No room right now&quot; rows are folded into one line.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.18.zip" length="43654246" type="application/octet-stream" sparkle:edSignature="qdr1LH2dhgvhgBet/HdSyBSeKKFiNt9dRu37ZDKIhtoFs9XA+aOh9RJeI1BvM9Kpec7xMLvuIe1ubbyoL42XDA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.17</title>
       <pubDate>Sat, 12 Dec 2026 06:10:52 +0000</pubDate>
       <sparkle:version>786</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Campfire tells you why it is quiet.</p><ul><li>Campfire goes quiet when another app is in a call or playing sound. Now the speaker button dims when that happens, and the sound pop-up says so.</li><li>The sound pop-up has a new switch, &quot;Go quiet during calls and videos&quot;, so you can turn that off.</li><li>If Music, Town and Effects are all switched off, the pop-up says that too.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.16.zip" length="43650056" type="application/octet-stream" sparkle:edSignature="baOx97KAFJFrZJZVuEWcEJR5nougyq8EiGU3wdpzHUUs++g61zFM2vv9nDAysYTKb++r0gZYwpBSahjA5/K9Bg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.15</title>
-      <pubDate>Fri, 11 Dec 2026 22:26:02 +0000</pubDate>
-      <sparkle:version>772</sparkle:version>
-      <sparkle:shortVersionString>2.2.15</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Building gets simpler.</p><ul><li>People come home whether or not a home is ready. Someone without a home sleeps on a bedroll by the fire and still does their job.</li><li>A tent is only offered when someone needs one, and its line says who it is for. A home someone lives in has its lantern lit at night.</li><li>Builds are quicker: 10 focus minutes for small ones, 20 for larger ones, 60 for the beacon. A build already under way keeps its share of progress.</li><li>Stone walls are gone. If your town had one, its embers are back in the pot.</li><li>More tents can now grow into cabins.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.15.zip" length="43649540" type="application/octet-stream" sparkle:edSignature="Tqc9fUhnUDQGn8j8/XzUDjLkLIogbWz4yDk4IkMcFnwxrEyHlPfmVjtQ0AlFcBgUIUfSSXj1UY103UjoZbXYCg=="/>
     </item>
   </channel>
 </rss>
