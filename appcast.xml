@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.17</title>
+      <pubDate>Sat, 12 Dec 2026 06:10:52 +0000</pubDate>
+      <sparkle:version>786</sparkle:version>
+      <sparkle:shortVersionString>2.2.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new Stats tab.</p><ul><li>The Stats tab is redrawn to match the Town menu: today against your goal, this week&#x27;s seven days with rest days marked, your streak, and a look back over the month, the year or all time.</li><li>The Year and month figures now count from your first day of use, so the averages are honest.</li><li>A new town shows one inviting line, not a page of zeros.</li><li>Settings &gt; History no longer repeats the chart.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.17.zip" length="43652535" type="application/octet-stream" sparkle:edSignature="kGWDHv1HHmTZQMDfhKplSyIXhnejza4PIkPaTDX7u0XcGCsKTE8n64n8tUrgODF0EMH+zbSldlkVh7Ad5nMUAA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.16</title>
       <pubDate>Sat, 12 Dec 2026 05:50:28 +0000</pubDate>
       <sparkle:version>774</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Building gets simpler.</p><ul><li>People come home whether or not a home is ready. Someone without a home sleeps on a bedroll by the fire and still does their job.</li><li>A tent is only offered when someone needs one, and its line says who it is for. A home someone lives in has its lantern lit at night.</li><li>Builds are quicker: 10 focus minutes for small ones, 20 for larger ones, 60 for the beacon. A build already under way keeps its share of progress.</li><li>Stone walls are gone. If your town had one, its embers are back in the pot.</li><li>More tents can now grow into cabins.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.15.zip" length="43649540" type="application/octet-stream" sparkle:edSignature="Tqc9fUhnUDQGn8j8/XzUDjLkLIogbWz4yDk4IkMcFnwxrEyHlPfmVjtQ0AlFcBgUIUfSSXj1UY103UjoZbXYCg=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.14</title>
-      <pubDate>Fri, 11 Dec 2026 21:58:52 +0000</pubDate>
-      <sparkle:version>759</sparkle:version>
-      <sparkle:shortVersionString>2.2.14</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Sound fix.</p><ul><li>If Campfire was muted when it updated to 2.2.13, the fire, river and music stayed off afterwards, while the speaker showed sound as on. They come back on with this update.</li><li>An old mute now becomes &quot;All sound off&quot;, so one click on the speaker&#x27;s All sound switch brings everything back.</li><li>People&#x27;s voices are never louder than they were before, even with the Town volume turned up.</li><li>Campfire and Campfire Dev no longer mute each other when both are running.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.14.zip" length="43648322" type="application/octet-stream" sparkle:edSignature="Bj6ucOSFkdc/28+fjP+InOp7TYwgtbTfOcpPpujUWKqU1KQ9eZJFbuq/OiBgo5aB1JNOdtd54oCey1QqGTRTBA=="/>
     </item>
   </channel>
 </rss>
