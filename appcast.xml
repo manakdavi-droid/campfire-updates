@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.20</title>
+      <pubDate>Sun, 13 Dec 2026 02:24:15 +0000</pubDate>
+      <sparkle:version>819</sparkle:version>
+      <sparkle:shortVersionString>2.2.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes the stutter that came with 2.2.19.</p><ul><li>The town no longer freezes for a moment several times a minute. In 2.2.19 every footstep, hammer blow and call could hold the whole picture still for up to a second.</li><li>Dragging the Town view quickly no longer makes the picture hitch.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.20.zip" length="43667647" type="application/octet-stream" sparkle:edSignature="RuhruuZFPIwwgI6gwMIY01i29hfQ4Rw1vl6OsTEQaBNRM4QTDbSDcLKQuqayuGNP9biDWSGs/acrRHfLBYRCCw=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.19</title>
       <pubDate>Sun, 13 Dec 2026 00:30:55 +0000</pubDate>
       <sparkle:version>815</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A clearer Build list.</p><ul><li>Anything you have paid for now sits in a &quot;Being built&quot; group at the top, with a bar and how much focus is left. Paying moves the row there at once, so you can always tell you paid.</li><li>Prices are a small number beside one ember: bright when the pot can pay, grey when it cannot. The orange blobs are gone.</li><li>One flat bar style for everything that fills.</li><li>Fewer words: the intro line goes after your first build, and the &quot;No room right now&quot; rows are folded into one line.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.18.zip" length="43654246" type="application/octet-stream" sparkle:edSignature="qdr1LH2dhgvhgBet/HdSyBSeKKFiNt9dRu37ZDKIhtoFs9XA+aOh9RJeI1BvM9Kpec7xMLvuIe1ubbyoL42XDA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.17</title>
-      <pubDate>Sat, 12 Dec 2026 06:10:52 +0000</pubDate>
-      <sparkle:version>786</sparkle:version>
-      <sparkle:shortVersionString>2.2.17</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A new Stats tab.</p><ul><li>The Stats tab is redrawn to match the Town menu: today against your goal, this week&#x27;s seven days with rest days marked, your streak, and a look back over the month, the year or all time.</li><li>The Year and month figures now count from your first day of use, so the averages are honest.</li><li>A new town shows one inviting line, not a page of zeros.</li><li>Settings &gt; History no longer repeats the chart.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.17.zip" length="43652535" type="application/octet-stream" sparkle:edSignature="kGWDHv1HHmTZQMDfhKplSyIXhnejza4PIkPaTDX7u0XcGCsKTE8n64n8tUrgODF0EMH+zbSldlkVh7Ad5nMUAA=="/>
     </item>
   </channel>
 </rss>
