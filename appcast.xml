@@ -3,6 +3,15 @@
   <channel>
     <title>Campfire</title>
     <item>
+      <title>Campfire 2.2.21</title>
+      <pubDate>Mon, 14 Dec 2026 01:53:31 +0000</pubDate>
+      <sparkle:version>822</sparkle:version>
+      <sparkle:shortVersionString>2.2.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>You can build east again.</p><ul><li>A torch post spot is now offered on each side of the fire. Before, only one side was offered at a time, and once a trip had found the spring that side was always the west. The east, and with it the bridge, stayed closed.</li><li>The Build list has a torch post row for each side and says which way it takes the light.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.21.zip" length="43667837" type="application/octet-stream" sparkle:edSignature="es+q3zyf0bCtsNUBBNdn3+M7CbEQsj/NpG0U9lTQ/8g3dPEEHLiKMMnBNVK6NRVh+CKhD69xK6oUYxkvyNu8DA=="/>
+    </item>
+    <item>
       <title>Campfire 2.2.20</title>
       <pubDate>Sun, 13 Dec 2026 02:24:15 +0000</pubDate>
       <sparkle:version>819</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Performance fixes, and five large homes.</p><ul><li>Campfire no longer slows down over a long session. A drawing step that failed used to make every later step slower and could blank the notch; that is fixed.</li><li>The app stops creating thousands of throwaway drawing surfaces, which made memory climb while the panel was open.</li><li>With the Town tab open, the town costs about a third less to run.</li><li>The keeper walks to a building site once and stays there until the work is done.</li><li>People walking in the closed notch move at even gaps.</li><li>Five large homes: the jettied hall, and the new carved longhouse, boat hall, porch farmstead and stave house. A town with a turf hall or stone barn-house gets one of the new ones in its place.</li><li>Footsteps are quieter.</li></ul>]]></description>
       <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.19.zip" length="43667678" type="application/octet-stream" sparkle:edSignature="m+oktA67UBl5Q5sc3L9vnD5bD3KmaicR6m2GMIBQbRFA4LXc3+3ZG1V5Lna5cC4DaYG91nwm0oor5txNvXSQBA=="/>
-    </item>
-    <item>
-      <title>Campfire 2.2.18</title>
-      <pubDate>Sat, 12 Dec 2026 17:05:16 +0000</pubDate>
-      <sparkle:version>793</sparkle:version>
-      <sparkle:shortVersionString>2.2.18</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A clearer Build list.</p><ul><li>Anything you have paid for now sits in a &quot;Being built&quot; group at the top, with a bar and how much focus is left. Paying moves the row there at once, so you can always tell you paid.</li><li>Prices are a small number beside one ember: bright when the pot can pay, grey when it cannot. The orange blobs are gone.</li><li>One flat bar style for everything that fills.</li><li>Fewer words: the intro line goes after your first build, and the &quot;No room right now&quot; rows are folded into one line.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/manakdavi-droid/campfire-updates/main/releases/Campfire-2.2.18.zip" length="43654246" type="application/octet-stream" sparkle:edSignature="qdr1LH2dhgvhgBet/HdSyBSeKKFiNt9dRu37ZDKIhtoFs9XA+aOh9RJeI1BvM9Kpec7xMLvuIe1ubbyoL42XDA=="/>
     </item>
   </channel>
 </rss>
